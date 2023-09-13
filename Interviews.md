@@ -23,3 +23,7 @@ Feedback and Suggestions:
 * What would make you visit the gallery more frequently?
 * Are there any barriers or challenges that currently prevent you from visiting or fully engaging with the gallery?
 * If you could redesign one aspect of the gallery experience, what would it be and why?
+
+## Transcript
+### Participant A
+### Participant B

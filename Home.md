@@ -32,7 +32,7 @@ Feedback and Suggestions:
 ## 2-2 Transcript
 ### Participant A
 ### Participant B
-### Participant C
+
 # 3 Stand-Up Two
 # 4 Design Process
 # 5 Ethical Considerations

@@ -32,6 +32,7 @@ Feedback and Suggestions:
 ## 2-2 Transcript
 ### Participant A
 ### Participant B
+### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)
 
 # 3 Stand-Up Two
 # 4 Design Process

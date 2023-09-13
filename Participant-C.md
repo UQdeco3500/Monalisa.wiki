@@ -2,8 +2,6 @@
 
 **Interviewer**: Hello, Participant C! Thank you for agreeing to this interview. Let's begin.
 
-#### Visitor Experience and Engagement:
-
 **Interviewer**: How often do you visit art galleries, and what usually draws you in?
 
 **Participant C**: I usually visit art galleries a couple of times a year, mostly when I hear about an intriguing exhibition or when I have guests visiting. What draws me in is usually the uniqueness of the art and the opportunity to learn about different cultures.
@@ -28,8 +26,6 @@
 
 **Participant C**: I enjoyed the interactive app at MONA, but usually, I prefer audio guides for the depth of information they provide.
 
-#### Use of Technology:
-
 **Interviewer**: Have you ever used a mobile app or other digital tools while visiting an art gallery? What was your experience?
 
 **Participant C**: Yes, at MONA. It was fantastic. The app provided auto-generated art recommendations, and I felt like I was on a personalized art tour.
@@ -46,8 +42,6 @@
 
 **Participant C**: Podcasts or video interviews with artists and curators would be great. It would offer a deeper understanding of the artwork.
 
-#### Engagement Beyond the Gallery:
-
 **Interviewer**: How do you typically hear about new exhibitions or events happening at the gallery?
 
 **Participant C**: Mostly through social media and sometimes via email newsletters.
@@ -59,8 +53,6 @@
 **Interviewer**: How likely are you to share your gallery experiences on social media or with friends and family?
 
 **Participant C**: Quite likely, especially if I had a good experience. I already shared my visit to MONA on my Instagram.
-
-#### Feedback and Suggestions:
 
 **Interviewer**: Are there specific types of art or exhibitions you wish the gallery would feature more often?
 

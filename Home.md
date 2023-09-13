@@ -1,6 +1,9 @@
 Welcome to the Monalisa wiki!
-# 1 Interviews
-## 1-1 Interview Questions
+# 1 Design Proposal
+## 1-1 Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
+
+# 2 Stand-Up One
+## 2-1 Interview Questions
 Visitor Experience and Engagement:
 * How often do you visit art galleries, and what usually draws you in?
 * How long do you usually spend in art galleries?
@@ -26,15 +29,10 @@ Feedback and Suggestions:
 * Are there any barriers or challenges that currently prevent you from visiting or fully engaging with the gallery?
 * If you could redesign one aspect of the gallery experience, what would it be and why?
 
-## 1-2 Transcript
-### 1-2-1 Participant A
-### 1-2-2 Participant B
-
-# 2 Design Proposal
-## 2-1 Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
-
-# 3 Stand-Up One
-# 4 Stand-Up Two
-# 5 Design Process
-# 6 Ethical Considerations
+## 2-2 Transcript
+### 2-2-1 Participant A
+### 2-2-2 Participant B
+# 3 Stand-Up Two
+# 4 Design Process
+# 5 Ethical Considerations
 

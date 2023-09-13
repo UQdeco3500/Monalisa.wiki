@@ -1,5 +1,5 @@
 Welcome to the Monalisa wiki!
-# [Interviews](https://github.com/UQdeco3500/Monalisa/wiki/Interviews)
+# Interviews
 ## Interview Questions
 * Visitor Experience and Engagement:
 * How often do you visit art galleries, and what usually draws you in?
@@ -30,7 +30,9 @@ Feedback and Suggestions:
 ### Participant A
 ### Participant B
 
-# [Proposal Slides](https://github.com/UQdeco3500/Monalisa/wiki/Proposal-Slides)
+# Design Proposal
+* Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
+
 # [Stand-Up One](https://github.com/UQdeco3500/Monalisa/wiki/Stand%E2%80%90Up-One)
 # Stand-Up Two
 # Design Process

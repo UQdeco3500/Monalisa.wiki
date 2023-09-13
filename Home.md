@@ -1,6 +1,6 @@
 Welcome to the Monalisa wiki!
 # 1 Design Proposal
-## 1-1 Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
+* Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
 
 # 2 Stand-Up One
 ## 2-1 Interview Questions

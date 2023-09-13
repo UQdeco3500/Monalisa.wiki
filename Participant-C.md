@@ -16,7 +16,7 @@
 
 **Interviewer**: What factors contribute most to your overall satisfaction when visiting an art gallery?
 
-**Participant C**: I value a `clean layout`, _friendly staff_, and of course, `the quality of the art` itself._ The availability of learning resources_, like guides or interactive apps, also makes a big difference.
+**Participant C**: I value a `clean layout`, `friendly staff`, and of course, `the quality of the art` itself. The availability of learning resources, like guides or interactive apps, also makes a big difference.
 
 **Interviewer**: Do you feel the current design and layout of the gallery encourages interaction and engagement with the artworks?
 

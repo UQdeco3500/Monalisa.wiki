@@ -1,4 +1,3 @@
-# Interview Questions
 Visitor Experience and Engagement:
 * How often do you visit art galleries, and what usually draws you in?
 * How long do you usually spend in art galleries?

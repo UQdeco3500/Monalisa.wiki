@@ -30,8 +30,8 @@ Feedback and Suggestions:
 * If you could redesign one aspect of the gallery experience, what would it be and why?
 
 ## 2-2 Transcript
-### 2-2-1 Participant A
-### 2-2-2 Participant B
+### Participant A
+### Participant B
 # 3 Stand-Up Two
 # 4 Design Process
 # 5 Ethical Considerations

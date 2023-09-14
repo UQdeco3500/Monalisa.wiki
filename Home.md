@@ -9,7 +9,7 @@ Our target group isn't just defined by their age; `we're focusing on young visit
 
 Traditional barriers to engagement in art galleries include lack of prior art knowledge, perceived elitism, and a passive viewing experience. `Our project aims to leverage mobile technology to provide an interactive guide that customizes information based on user preferences and prior art knowledge, thereby making the art experience more accessible and engaging.`
 
-To ensure our project does no harm, we will incorporate `[ethical considerations](https://github.com/UQdeco3500/Monalisa/wiki#ethical-considerations)` into each phase of development. We are committed to conducting a series of `pre-tests`, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
+To ensure our project does no harm, we will incorporate [`ethical considerations`](https://github.com/UQdeco3500/Monalisa/wiki#ethical-considerations) into each phase of development. We are committed to conducting a series of `pre-tests`, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
 
 ### Ethical Considerations:
 #### Privacy

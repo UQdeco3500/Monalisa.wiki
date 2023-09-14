@@ -4,15 +4,15 @@
 
 **Interviewer**: How often do you visit art galleries, and what usually draws you in?
 
-**Participant C**: I usually visit art galleries a couple of times a year, mostly when I hear about an intriguing exhibition or when I have guests visiting. What draws me in is usually the uniqueness of the art and the opportunity to learn about different cultures.
+**Participant C**: I usually visit art galleries a couple of times a year, mostly when I hear about `an intriguing exhibition` or when I `have guests visiting`. What draws me in is usually the uniqueness of the art and the opportunity to learn about different cultures.
 
 **Interviewer**: How long do you usually spend in art galleries?
 
-**Participant C**: Typically, around two to three hours. It depends on how engaging the exhibitions are.
+**Participant C**: Typically, `around two to three hours`. It depends on how engaging the exhibitions are.
 
 **Interviewer**: Can you recall a particularly memorable experience at an art gallery? What made it stand out?
 
-**Participant C**: My visit to MONA was memorable because of the app that recommended artworks based on my proximity to them within the museum. As someone unfamiliar with Australian art, it provided an intuitive way to explore.
+**Participant C**: My visit to `MONA` was memorable because of the app that recommended artworks based on my proximity to them within the museum. As someone `unfamiliar with Australian art`, it provided an intuitive way to explore.
 
 **Interviewer**: What factors contribute most to your overall satisfaction when visiting an art gallery?
 
@@ -75,5 +75,5 @@
 **Participant C**: You're welcome! I'm glad I could contribute.
 
 References:
-[1]Coded based on: P. Burnard, “A method of analysing interview transcripts in qualitative research,” Nurse Education Today, vol. 11, no. 6, pp. 461–466, 1991, doi: https://doi.org/10.1016/02606917(91)90009Y.
+1. Coded based on: P. Burnard, “A method of analysing interview transcripts in qualitative research,” Nurse Education Today, vol. 11, no. 6, pp. 461–466, 1991, doi: https://doi.org/10.1016/02606917(91)90009Y.
 ‌

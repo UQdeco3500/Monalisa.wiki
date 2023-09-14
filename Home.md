@@ -45,7 +45,7 @@ Feedback and Suggestions:
 
 ## 2-3 Transcript
 ### Participant A
-### Participant B
+### [Participant B](https://github.com/UQdeco3500/Monalisa/wiki/Participant-B)
 ### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)
 
 # 3 Stand-Up Two

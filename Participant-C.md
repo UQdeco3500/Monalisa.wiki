@@ -73,3 +73,7 @@
 **Interviewer**: Thank you, Participant C. Your insights are invaluable as we aim to improve the visitor experience at art galleries, especially with the incorporation of technology.
 
 **Participant C**: You're welcome! I'm glad I could contribute.
+
+References:
+[1]Coded based on: P. Burnard, “A method of analysing interview transcripts in qualitative research,” Nurse Education Today, vol. 11, no. 6, pp. 461–466, 1991, doi: https://doi.org/10.1016/02606917(91)90009Y.
+‌

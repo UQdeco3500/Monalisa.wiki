@@ -2,11 +2,6 @@ Welcome to the Monalisa wiki!
 # 1 Design Proposal
 * Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
 
-### Research Methods:
-Through the observations, we look forward to gaining insights into visitor habits when visiting art galleries. For example, their usage of technology provided by the galleries or the mechanisms which could improve their involvement. Moreover, we look for what different behaviors are present between regular and non-regular visitors, for both permanent and temporary exhibitions/installations. Additionally, we expect to explore how the existing mechanisms are used to enhance user engagement, and how the mechanisms support the users.
-
-As for interviews, we aim to understand multiple facets of visitor experience and engagement in art galleries. By covering topics like visit frequency, memorable experiences, and technological interactions, these interviews hope to identify what truly matters to visitors, thus enabling the gallery to cater more effectively to its audience. We should ask visitor experience relative questions to pinpoint what attracts individuals to galleries in the first place—be it the type of art displayed, the gallery's design, or other factors. We also aim to discern the visitor’s level of satisfaction and engagement, assessing whether the gallery's existing layout and informational methods are effective. Technology is crucial for future-proofing the visitor experience. By asking about the use of mobile apps and digital tools, as well as openness to newer technologies like virtual reality, we can gauge how to best integrate technology into its offering without alienating its audience.
-
 ### Our response to presentation feedbacks:
 Our study zeroes in on the UQ Art Gallery specifically because it registers the highest rate of engagement among younger audiences when compared to other local art venues. 
 
@@ -17,7 +12,12 @@ Traditional barriers to engagement in art galleries include lack of prior art kn
 To ensure our project does no harm, we will incorporate ethical considerations into each phase of development. We are committed to conducting a series of pre-tests, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
 
 # 2 Stand-Up One
-## 2-1 Interview Questions
+## 2-1 Research Methods:
+Through the observations, we look forward to gaining insights into visitor habits when visiting art galleries. For example, their usage of technology provided by the galleries or the mechanisms which could improve their involvement. Moreover, we look for what different behaviors are present between regular and non-regular visitors, for both permanent and temporary exhibitions/installations. Additionally, we expect to explore how the existing mechanisms are used to enhance user engagement, and how the mechanisms support the users.
+
+As for interviews, we aim to understand multiple facets of visitor experience and engagement in art galleries. By covering topics like visit frequency, memorable experiences, and technological interactions, these interviews hope to identify what truly matters to visitors, thus enabling the gallery to cater more effectively to its audience. We should ask visitor experience relative questions to pinpoint what attracts individuals to galleries in the first place—be it the type of art displayed, the gallery's design, or other factors. We also aim to discern the visitor’s level of satisfaction and engagement, assessing whether the gallery's existing layout and informational methods are effective. Technology is crucial for future-proofing the visitor experience. By asking about the use of mobile apps and digital tools, as well as openness to newer technologies like virtual reality, we can gauge how to best integrate technology into its offering without alienating its audience.
+
+## 2-2 Interview Questions
 Visitor Experience and Engagement:
 * How often do you visit art galleries, and what usually draws you in?
 * How long do you usually spend in art galleries?
@@ -43,7 +43,7 @@ Feedback and Suggestions:
 * Are there any barriers or challenges that currently prevent you from visiting or fully engaging with the gallery?
 * If you could redesign one aspect of the gallery experience, what would it be and why?
 
-## 2-2 Transcript
+## 2-3 Transcript
 ### Participant A
 ### Participant B
 ### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)

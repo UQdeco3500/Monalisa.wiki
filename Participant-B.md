@@ -1,3 +1,5 @@
+## Transcript of Interview with Participant B
+
 * How often do you visit art galleries, and what usually draws you in?
 
 > I visit art galleries `every few months` when I have some free time from my IT studies. `I love seeing the different perspectives that artists have and the creative ways they express themselves`.

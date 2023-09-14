@@ -21,12 +21,17 @@ Our technological innovations will aim for a seamless personalized visitor exper
 of the art gallery. The objective is to enrich the individual journey of each visitor, turning them into advocates for the gallery, while also gathering generalized metrics that can be utilized to gauge the exhibition's overall effectiveness and reach.
 
 # 2 Stand-Up One
-## 2-1 Research Methods:
+## 2-1 Research Methods
+### Observation
 Through the observations, we look forward to gaining insights into visitor habits when visiting art galleries. For example, their usage of technology provided by the galleries or the mechanisms which could improve their involvement. Moreover, we look for what different behaviors are present between regular and non-regular visitors, for both permanent and temporary exhibitions/installations. Additionally, we expect to explore how the existing mechanisms are used to enhance user engagement, and how the mechanisms support the users.
 
+### Interviews
 As for interviews, we aim to understand multiple facets of visitor experience and engagement in art galleries. By covering topics like visit frequency, memorable experiences, and technological interactions, these interviews hope to identify what truly matters to visitors, thus enabling the gallery to cater more effectively to its audience. We should ask visitor experience relative questions to pinpoint what attracts individuals to galleries in the first place—be it the type of art displayed, the gallery's design, or other factors. We also aim to discern the visitor’s level of satisfaction and engagement, assessing whether the gallery's existing layout and informational methods are effective. Technology is crucial for future-proofing the visitor experience. By asking about the use of mobile apps and digital tools, as well as openness to newer technologies like virtual reality, we can gauge how to best integrate technology into its offering without alienating its audience.
 
-## 2-2 Interview Questions
+## 2-2 Observation Photos
+The link lead to our observation photos: [Observation Photos](https://github.com/UQdeco3500/Monalisa/wiki/Observation-Photos)
+
+## 2-3 Interview Questions
 Visitor Experience and Engagement:
 * How often do you visit art galleries, and what usually draws you in?
 * How long do you usually spend in art galleries?

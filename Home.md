@@ -57,6 +57,16 @@ Feedback and Suggestions:
 ### [Participant B](https://github.com/UQdeco3500/Monalisa/wiki/Participant-B)
 ### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)
 
+## 2-4 Findings:
+#### How, and how well, does your system enable users to “be social”?
+Our system aims to facilitate social engagement through features like a `social sharing playground` where visitors can discuss artworks with other enthusiasts. We can include options for visitors to leave their insights or reviews about a specific artwork that future visitors can then see and comment on, facilitating a dialogue between different visits. Through observations, we noticed that visitors tend to engage more with installations that allow for some level of interaction or discussion. Interviews further highlighted that visitors value the social aspects of a gallery visit, including sharing experiences through social media.
+
+#### How does it take into account changes in social context?
+Through continuous visitor feedback analysis, the system can adapt to offer new social features that resonate with current behaviors. For example, if we find that users highly value sharing their gallery experiences but prefer to curate who sees their content, we could refine our social sharing features to offer more selective visibility options. This would enable users to share with specific groups or individuals, rather than broadcasting to a broader audience. Moreover, we could also include features like an interactive map that highlights popular artworks or installations, helping users to tune into the collective experience.
+
+#### How does it take into account changes in physical context?
+The portable device could offer location-based services that adapt the information and engagement options based on where the visitor is within the gallery. Through observations and interviews, we have identified that this feature should work seamlessly and should be non-intrusive.
+
 # 3 Stand-Up Two
 # 4 Design Process
 # 5 Ethical Considerations

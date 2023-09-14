@@ -3,13 +3,20 @@ Welcome to the Monalisa wiki!
 * Slides: [Week 6 Presentation.pptx](https://github.com/UQdeco3500/Monalisa/files/12593510/Week.6.Presentation.pptx)
 
 ### Our response to presentation feedbacks:
-Our study zeroes in on the UQ Art Gallery specifically because it registers the highest rate of engagement among younger audiences when compared to other local art venues. 
+Our study zeroes in on the UQ Art Gallery specifically because it registers `the highest rate of engagement among younger audiences` when compared to other local art venues. 
 
-Our target group isn't just defined by their age; we're focusing on young visitors who are not familiar with art. This demographic represents an untapped audience with significant potential. Our project aims to create a more interactive and captivating art experience that aligns with their digital lifestyle.
+Our target group isn't just defined by their age; `we're focusing on young visitors who are not familiar with art.` This demographic represents an untapped audience with significant potential. Our project aims to create a more interactive and captivating art experience that aligns with their digital lifestyle.
 
-Traditional barriers to engagement in art galleries include lack of prior art knowledge, perceived elitism, and a passive viewing experience. Our project aims to leverage mobile technology to provide an interactive guide that customizes information based on user preferences and prior art knowledge, thereby making the art experience more accessible and engaging.
+Traditional barriers to engagement in art galleries include lack of prior art knowledge, perceived elitism, and a passive viewing experience. `Our project aims to leverage mobile technology to provide an interactive guide that customizes information based on user preferences and prior art knowledge, thereby making the art experience more accessible and engaging.`
 
-To ensure our project does no harm, we will incorporate ethical considerations into each phase of development. We are committed to conducting a series of pre-tests, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
+To ensure our project does no harm, we will incorporate `ethical considerations` into each phase of development. We are committed to conducting a series of `pre-tests`, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
+
+### Ethical Considerations:
+#### Privacy
+#### Security
+#### Balance
+Our technological innovations will aim for a seamless personalized visitor experiences while not intervene the experience of other visitors
+of the art gallery. The objective is to enrich the individual journey of each visitor, turning them into advocates for the gallery, while also gathering generalized metrics that can be utilized to gauge the exhibition's overall effectiveness and reach.
 
 # 2 Stand-Up One
 ## 2-1 Research Methods:

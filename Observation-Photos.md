@@ -6,5 +6,4 @@
 ![IMG_0977](https://github.com/UQdeco3500/Monalisa/assets/92884378/ccd940c1-8c8b-4646-a0f6-e4d928b48b6b)
 ![20230910_105449](https://github.com/UQdeco3500/Monalisa/assets/143372078/1d7a161b-ba07-4598-a05f-fdecd122abae)
 ![20230910_105502](https://github.com/UQdeco3500/Monalisa/assets/143372078/f5bb7281-ee1e-48d0-8c0f-6736a4011e8f)
-![20230910_105315](https://github.com/UQdeco3500/Monalisa/assets/143372078/52ab2dd3-8514-4ea5-9ab6-5b0fd708d53a)
 ![20230910_110838](https://github.com/UQdeco3500/Monalisa/assets/143372078/19ba611a-184e-4fb3-8919-000f92716346)

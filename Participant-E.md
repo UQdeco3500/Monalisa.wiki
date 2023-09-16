@@ -1,4 +1,4 @@
-## Participant E Interview Answers
+**Participant E Interview Answers**
 
 ## Visitor Experience and Engagement:
 ### 1. How often do you visit art galleries, and what usually draws you in?

@@ -61,6 +61,7 @@ Feedback and Suggestions:
 ### Participant A
 ### [Participant B](https://github.com/UQdeco3500/Monalisa/wiki/Participant-B)
 ### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)
+### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-D)
 
 ## 2-4 Findings:
 #### Social and Mobile Extent

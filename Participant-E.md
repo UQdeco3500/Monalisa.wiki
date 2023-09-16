@@ -48,7 +48,7 @@ The gallery needs to find its own features. The same thing, they can use differe
 The price and location. Exhibition concepts. Reviews
 
 ### 3. Are there any barriers or challenges that currently prevent you from visiting or fully engaging with the gallery?
-Maybe the price or the COVID-19.
+No, maybe the price or the COVID-19.
 
 ### 4. If you could redesign one aspect of the gallery experience, what would it be and why?
 Exhibition’s theme and concept. How to use software or hardware to enhance the gallery experience.

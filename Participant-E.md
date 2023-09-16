@@ -1,5 +1,3 @@
-**Participant E Interview Answers**
-
 ## Visitor Experience and Engagement:
 ### 1. How often do you visit art galleries, and what usually draws you in?
 3 or 4 per month. The exhibition’s concepts, artists, artworks, and their advertisement (social media).

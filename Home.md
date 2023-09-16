@@ -58,7 +58,7 @@ Feedback and Suggestions:
 * If you could redesign one aspect of the gallery experience, what would it be and why?
 
 ## 2-3 Transcript
-### Participant A
+### [Participant A](https://github.com/UQdeco3500/Monalisa/wiki/Participant-A)
 ### [Participant B](https://github.com/UQdeco3500/Monalisa/wiki/Participant-B)
 ### [Participant C](https://github.com/UQdeco3500/Monalisa/wiki/Participant-C)
 ### [Participant D](https://github.com/UQdeco3500/Monalisa/wiki/Participant-D)

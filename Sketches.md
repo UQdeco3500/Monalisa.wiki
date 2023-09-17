@@ -4,3 +4,4 @@ This page is for sketches.
 ![Picture1](https://github.com/UQdeco3500/Monalisa/assets/143372078/64ae3776-8385-4ac4-ac09-40c68baa0b4c)
 ![IMG_3977](https://github.com/UQdeco3500/Monalisa/assets/143481225/ca657936-8048-46e7-9526-731d8aadf357)
 ![IMG_3978](https://github.com/UQdeco3500/Monalisa/assets/143481225/a68e9789-6a0a-4d5e-9285-7c912af26604)
+![IMG_0749](https://github.com/UQdeco3500/Monalisa/assets/106574765/97856c3e-97e7-4420-9beb-5ff5e4c9b110)

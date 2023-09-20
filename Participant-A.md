@@ -36,3 +36,6 @@
 > I think is my work. I `have no time` to physically visit the art gallery and feel tired to visit it in weekend as I'm not an art gallery lover.
 * If you could redesign one aspect of the gallery experience, what would it be and why?
 > I would change the `way people interact with artworks`, not just simply watching the descriptions. Maybe some games that allow visitors know more about the artwork and increase their interests to stay in the art gallery.
+**# Findings**
+Users want to interact with the artwork in a novel way, the traditional way is too boring.
+Users usually spend 1-2 hour in a art museum and finally have no idea what to do.

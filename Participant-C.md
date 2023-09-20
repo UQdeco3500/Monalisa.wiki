@@ -92,4 +92,8 @@ Delivery mode:
 1. **Information Medium Preference**: Prefers interactive, immersive technology and audio guides for in-depth information about artworks.(Open to augmented reality and virtual reality features as long as they don't distract from the art.)
 2. **Resources**: Interested in narratives about artists of each artwork for deeper understanding.
 3. **Community Engagement**: Virtual gallery tours and playground would be engaging.
+
+<img width="917" alt="Screenshot 2023-09-20 at 11 35 09 am" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/218faf83-7f02-4da5-b031-bb2f6968221a">
+
+
 ‌

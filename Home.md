@@ -86,5 +86,3 @@ Our portable device can offer location-based services that modify both the infor
 
 # 3 Stand-Up Two
 # 4 Design Process
-# 5 Ethical Considerations
-

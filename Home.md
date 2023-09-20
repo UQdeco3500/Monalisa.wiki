@@ -79,10 +79,10 @@ This page contains the sketches of our low fidelity prototype concepts:
 [Sketches of low fidelity prototype](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype)
 
 #### Changes in social context
-Through continuous visitor feedback analysis, the system can adapt to offer new social features that resonate with current behaviors. For example, if we find that users highly value sharing their gallery experiences but prefer to curate who sees their content, we could refine our social sharing features to offer more selective visibility options. This would enable users to share with specific groups or individuals, rather than broadcasting to a broader audience. Moreover, we could also include features like an interactive map that highlights popular artworks or installations, helping users to tune into the collective experience.
+By continuously analyzing visitor feedback, our system can be fine-tuned to offer social features that align with emerging behaviors. For instance, if data shows that visitors are keen on sharing their gallery experiences but desire greater control over their audience, we could refine our social sharing options to provide more selective visibility settings. This way, users can share content with specific groups or individuals rather than a broader audience. Additionally, an interactive map could spotlight popular artworks, allowing users to tap into the collective gallery experience.
 
 #### Changes in physical context
-The portable device could offer location-based services that adapt the information and engagement options based on where the visitor is within the gallery. Through observations and interviews, we have identified that this feature should work seamlessly and should be non-intrusive.
+Our portable device can offer location-based services that modify both the information displayed and engagement options according to the visitor’s current location in the gallery. Based on our observations and interviews, it’s crucial for this feature to operate seamlessly and unobtrusively.
 
 # 3 Stand-Up Two
 # 4 Design Process

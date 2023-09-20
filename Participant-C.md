@@ -76,4 +76,20 @@
 
 References:
 1. Coded based on: P. Burnard, “A method of analysing interview transcripts in qualitative research,” Nurse Education Today, vol. 11, no. 6, pp. 461–466, 1991, doi: https://doi.org/10.1016/02606917(91)90009Y.
+
+### Key findings of this interview:
+Habits:
+1. **Frequency of Visits**: Participant C visits galleries a few times a year, often driven by intriguing exhibitions or when hosting guests.
+2. **Time Spent**: Around 2-3 hours, depending on how engaging the exhibitions are.
+3. **Primary Attraction**: Unique art and cultural learning opportunities draw them in.
+
+Experiences:
+1. **Factors for Satisfaction**: A clean layout, friendly staff, high-quality art, and learning resources like guides or interactive apps contribute to overall satisfaction.
+2. **Technology Usage**: Had a positive experience using an interactive app at MONA, which auto-generated art recommendations.
+4. **Social Media Engagement**: Likely to share experiences on social media if the experience is good, as evidenced by their sharing of their MONA visit.
+
+Delivery mode:
+1. **Information Medium Preference**: Prefers interactive, immersive technology and audio guides for in-depth information about artworks.(Open to augmented reality and virtual reality features as long as they don't distract from the art.)
+2. **Resources**: Interested in narratives about artists of each artwork for deeper understanding.
+3. **Community Engagement**: Virtual gallery tours and playground would be engaging.
 ‌

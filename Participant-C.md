@@ -77,7 +77,7 @@
 References:
 1. Coded based on: P. Burnard, “A method of analysing interview transcripts in qualitative research,” Nurse Education Today, vol. 11, no. 6, pp. 461–466, 1991, doi: https://doi.org/10.1016/02606917(91)90009Y.
 
-### Key findings of this interview:
+### Key findings of this interview
 Habits:
 1. **Frequency of Visits**: Participant C visits galleries a few times a year, often driven by intriguing exhibitions or when hosting guests.
 2. **Time Spent**: Around 2-3 hours, depending on how engaging the exhibitions are.
@@ -93,6 +93,7 @@ Delivery mode:
 2. **Resources**: Interested in narratives about artists of each artwork for deeper understanding.
 3. **Community Engagement**: Virtual gallery tours and playground would be engaging.
 
+### Affinity Diagram
 <img width="917" alt="Screenshot 2023-09-20 at 11 35 09 am" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/218faf83-7f02-4da5-b031-bb2f6968221a">
 
 

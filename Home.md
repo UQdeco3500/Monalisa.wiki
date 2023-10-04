@@ -85,4 +85,13 @@ By continuously analyzing visitor feedback, our system can be fine-tuned to offe
 Our portable device can offer location-based services that modify both the information displayed and engagement options according to the visitor’s current location in the gallery. Based on our observations and interviews, it’s crucial for this feature to operate seamlessly and unobtrusively.
 
 # 3 Stand-Up Two
+## 3-1 Mid fidelity prototype
+## 3-2 User Testing
+We conducted user testing utilizing the 'Think Aloud' method, which allowed us to gain further insights into the user experience. This approach enabled participants to verbalize their thoughts, emotions, and decision-making processes actively and spontaneously while interacting with our prototype. By carefully analyzing their feedback, we were able to understand the clarity and helpfulness of our current solution from the perspective of our target users. The tasks set for users are as follows:
+1.
+2.
+3.
+4.
+## 3-3 Evaluations
+
 # 4 Design Process

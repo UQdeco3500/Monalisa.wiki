@@ -91,16 +91,16 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 
 Task 1: Interact with and gain further information for the 'Mona Lisa'.
 * To test if participants can intuitively interact with the artwork on the system and gain its details. 
-* To check if participants understand the information presentation about the artwork. (?)
+* To check if participants understand the information presentation about the artwork.
 
 Task 2: Express a 'smile' emotional response to the artwork.
 * To test how easily participants can interact with the system to express their emotions about the artwork.
 
 Task 3: Find the 'Mona Lisa' in the collection page.
-* To test how participants easily find a specific artwork on the collection page (or on the platform?).
+* To test how participants easily find a specific artwork on the collection page.
 
 Task 4: Explore the 'Flower' artwork next in the art gallery.
-* To test the navigation feature (?) and ensure participants understand how to move to the next artwork within the gallery.
+* To test the navigation feature and ensure participants understand how to move to the next artwork within the gallery.
 
 ## 3-3 Evaluations
 

@@ -100,7 +100,7 @@ Task 3: Find the 'Mona Lisa' in the collection page.
 * To test how participants easily find a specific artwork on the collection page (or on the platform?).
 
 Task 4: Explore the 'Flower' artwork next in the art gallery.
-* To test the navigation feature (?) and how participants move to the next artwork within the gallery.
+* To test the navigation feature (?) and ensure participants understand how to move to the next artwork within the gallery.
 
 ## 3-3 Evaluations
 

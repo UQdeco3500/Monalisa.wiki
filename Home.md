@@ -102,7 +102,7 @@ Task 3: Find the 'Mona Lisa' in the collection page.
 Purpose:
 * To test how participants easily find a specific artwork on the collection page (or on the platform?).
 
-4.Explore the 'Flower' artwork next in the art gallery.
+Task 4: Explore the 'Flower' artwork next in the art gallery.
 
 ## 3-3 Evaluations
 

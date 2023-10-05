@@ -90,16 +90,13 @@ Our portable device can offer location-based services that modify both the infor
 We conducted user testing utilising the 'Think Aloud' method, which allowed us to gain further insights into the user experience. This approach enabled participants to verbalize their thoughts, emotions, and decision-making processes actively and spontaneously while interacting with our prototype. By carefully analyzing their feedback, we were able to understand the clarity and helpfulness of our current solution from the perspective of our target users. The tasks set for users are as follows:
 
 Task 1: Interact with and gain further information for the 'Mona Lisa'.
-"\n"Purpose:
 * To test if participants can intuitively interact with the artwork on the system and gain its details. 
 * To check if participants understand the information presentation about the artwork. (?)
 
 Task 2: Express a 'smile' emotional response to the artwork.
-Purpose:
 * To test how easily participants can interact with the system to express their emotions about the artwork.
 
 Task 3: Find the 'Mona Lisa' in the collection page.
-Purpose:
 * To test how participants easily find a specific artwork on the collection page (or on the platform?).
 
 Task 4: Explore the 'Flower' artwork next in the art gallery.

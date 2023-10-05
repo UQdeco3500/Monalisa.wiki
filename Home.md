@@ -98,7 +98,7 @@ Task 2: Express a 'smile' emotional response to the artwork.
 Purpose:
 * To test how easily participants can interact with the system to express their emotions about the artwork.
 
-3.Find the 'Mona Lisa' in the collection page.
+Task 3: Find the 'Mona Lisa' in the collection page.
 Purpose:
 * To test how participants easily find a specific artwork on the collection page (or on the platform?).
 

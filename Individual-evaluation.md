@@ -26,7 +26,7 @@ put your user testing evaluation here
 * They suggested that users should be asked to confirm if they want to go to a painting first before giving them the directions on the map, because users may have pressed on the wrong painting.
 * They said that all the painting names should be visible on the collection page, regardless of whether or not they have been collected, so that users can choose which one they are interested to see.
 
-My reflection:
+Overall evaluation:
 * There is no problem with the emoji pop-up. I think it was just how we worded the tasks and the order in which we put them that made the user a bit confused.
 * It is a good idea to keep the emoji pop-up feature, because it evoked the user’s interest.
 * There should be a pop-up confirmation message when users click on an uncollected artwork in the collection page instead of directly bringing them there, so users will not be disoriented. I think it also gives users more control over their experience.

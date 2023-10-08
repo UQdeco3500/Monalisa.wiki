@@ -1,6 +1,6 @@
 put your user testing evaluation here
 
-# User Test 1 (Helen)
+# User Test 1
 
 1. Interact with and gain further information for the “Monalisa”
 * The user clicked on the Monalisa painting instantly (they said the dot on the painting helped).

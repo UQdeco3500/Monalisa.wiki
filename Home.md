@@ -96,4 +96,6 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 
 ## 3-3 Evaluations
 
+Findings from user testing
+
 # 4 Design Process

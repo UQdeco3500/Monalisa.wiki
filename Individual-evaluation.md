@@ -34,29 +34,30 @@ Overall evaluation:
 # User Test 2
 
 1. Task 1: Interact with and gain further information for the “Monalisa”
-* The user clicked on the painting straightforward and quickly get into the next page as they can obviously notice the main painting on the screen.
+* The user clicked on the painting directly and quickly get into the next page as they can obviously notice the main painting on the screen.
 * Think Aloud: “I can tell there is a ‘Mona Lisa’ on the wall of the gallery. I think I should point on it to have further information.”
 
 2. Task 2: Express an emotional response to the “Monalisa”
-* The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up. 
+* The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up at this page. 
 * Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction.”
 
 3. Task 3: Collect “Monalisa” in your collection
 * The user was somewhat confused about collecting the painting because he did not think he wanted to collect it and showed low interest in this painting.
-* Think Aloud: “If I do not like ‘Mona Lisa’, can I just skip the choice of collecting it? Ok, but I understand it is a test so that I will click collection to collect it.”
+* Think Aloud: “If I do not like ‘Mona Lisa’, can I just skip the choice of collecting it? Ok, but I understand it is a test so that I will click 'collect' to collect it.”
 
 4. Task 4: Find the “Monalisa” in the collection page
 * The user was satisfied with he can see other users' choices.
-* The Users was happy that a high percentage of other users thought like he did.
+* The users was happy that a high percentage of other users thought like he did.
 * Think Aloud: “I can find that the ‘Mona Lisa’ is over here. And see that they’re 35% users think it is neutral as well.”
 
 5. Task 5: Explore the “Flower” artwork next in the art gallery
 * The user quickly found the flower painting and realise that after entering it was an AR simulation screen appeared.
 * It took some time for user to understand the information box because it looks like a music player interface.
-* The user found that the guidance provided on this page was very clear after realising it within a few seconds.
+* But the user found that the guidance provided on this page was very clear after realising it within a few seconds.
 * Think Aloud: “The flower is here...and there is an information box show on the right hand side, which looks like a music player. I think it give me the hint of how do I get it, right? and there is a map to guide me through.”
 
 Overall evaluation:
-* The user found the overall interface design intuitive, especially the function that displays the percentage of different emojis.
-* On the emoji page, a user expressed that he would prefer not to include low interest drawings in his favorites. To him, favoriting is somewhat akin to liking a painting. It might be better if the favorite page indicated that the painting has been viewed.
+* The overall interface design and functions were helpful for exploring the art museum. 
+* Retaining the 'display of percentage in different emojis' on the collection page is beneficial, as it enhances user engagement by fostering a sense of connection with others.
+* To the user, collecting is somewhat akin to liking a painting. It might be better to change the descriptive word to 'ok' instead of 'collect'.
 * The page that direct the user to the specific paintings is a bit informative, it can be considered that simplifying the content provided to the user more.

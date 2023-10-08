@@ -30,3 +30,28 @@ Overall evaluation:
 * There is no problem with the emoji pop-up. I think it was just how we worded the tasks and the order in which we put them that made the user a bit confused.
 * It is a good idea to keep the emoji pop-up feature, because it evoked the user’s interest.
 * There should be a pop-up confirmation message when users click on an uncollected artwork in the collection page instead of directly bringing them there, so users will not be disoriented. I think it also gives users more control over their experience.
+
+# User Test 2
+Task 1
+* The user clicked on the painting straightforward and quickly get into the next page as they can obviously notice the main painting on the screen.
+* Think Aloud: “I can tell there is a ‘Mona Lisa’ on the wall of the gallery. I think I should point on it to have further information.”
+Task 2
+* The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up. 
+* Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction.”
+Task 3
+* The user was somewhat confused about collecting the painting because he did not think he wanted to collect it and showed low interest in this painting.
+* Think Aloud: “If I do not like ‘Mona Lisa’, can I just skip the choice of collecting it? Ok, but I understand it is a test so that I will click collection to collect it.”
+Task 4
+* The user was satisfied with he can see other users' choices.
+* The Users was happy that a high percentage of other users thought like he did.
+* Think Aloud: “I can find that the ‘Mona Lisa’ is over here. And see that they’re 35% users think it is neutral as well.”
+Task 5
+* The user quickly found the flower painting and realise that after entering it was an AR simulation screen appeared.
+* It took some time for user to understand the information box because it looks like a music player interface.
+* The user found that the guidance provided on this page was very clear after realising it within a few seconds.
+* Think Aloud: “The flower is here...and there is an information box show on the right hand side, which looks like a music player. I think it give me the hint of how do I get it, right? and there is a map to guide me through.”
+
+Overall evaluation:
+* The user found the overall interface design intuitive, especially the function that displays the percentage of different emojis.
+* On the emoji page, a user expressed that he would prefer not to include low interest drawings in his favorites. To him, favoriting is somewhat akin to liking a painting. It might be better if the favorite page indicated that the painting has been viewed.
+* The page that direct the user to the specific paintings is a bit informative, it can be considered that simplifying the content provided to the user more.

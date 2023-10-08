@@ -90,7 +90,8 @@ Our portable device can offer location-based services that modify both the infor
 We conducted user testing utilising the 'Think Aloud' method, which allowed us to gain further insights into the user experience. This approach enabled participants to verbalize their thoughts, emotions, and decision-making processes actively and spontaneously while interacting with our prototype. By carefully analyzing their feedback, we were able to understand the clarity and helpfulness of our current solution from the perspective of our target users. The tasks set for users are as follows:
 
 1. Interact with and gain further information for the 'Mona Lisa'.
-2. Express a 'smile' emotional response to the artwork.
+2. Express an emotional response to the 'Mona Lisa'.
+3. Collect 'Mona Lisa' in your collection.
 3. Find the 'Mona Lisa' in the collection page.
 4. Explore the 'Flower' artwork next in the art gallery.
 

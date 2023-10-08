@@ -32,20 +32,25 @@ Overall evaluation:
 * There should be a pop-up confirmation message when users click on an uncollected artwork in the collection page instead of directly bringing them there, so users will not be disoriented. I think it also gives users more control over their experience.
 
 # User Test 2
-Task 1
+
+1. Task 1: Interact with and gain further information for the “Monalisa”
 * The user clicked on the painting straightforward and quickly get into the next page as they can obviously notice the main painting on the screen.
 * Think Aloud: “I can tell there is a ‘Mona Lisa’ on the wall of the gallery. I think I should point on it to have further information.”
-Task 2
+
+2. Task 2: Express an emotional response to the “Monalisa”
 * The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up. 
 * Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction.”
-Task 3
+
+3. Task 3: Collect “Monalisa” in your collection
 * The user was somewhat confused about collecting the painting because he did not think he wanted to collect it and showed low interest in this painting.
 * Think Aloud: “If I do not like ‘Mona Lisa’, can I just skip the choice of collecting it? Ok, but I understand it is a test so that I will click collection to collect it.”
-Task 4
+
+4. Task 4: Find the “Monalisa” in the collection page
 * The user was satisfied with he can see other users' choices.
 * The Users was happy that a high percentage of other users thought like he did.
 * Think Aloud: “I can find that the ‘Mona Lisa’ is over here. And see that they’re 35% users think it is neutral as well.”
-Task 5
+
+5. Task 5: Explore the “Flower” artwork next in the art gallery
 * The user quickly found the flower painting and realise that after entering it was an AR simulation screen appeared.
 * It took some time for user to understand the information box because it looks like a music player interface.
 * The user found that the guidance provided on this page was very clear after realising it within a few seconds.

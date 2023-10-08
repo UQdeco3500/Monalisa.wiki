@@ -95,10 +95,11 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 3. Find the 'Mona Lisa' in the collection page.
 4. Explore the 'Flower' artwork next in the art gallery.
 
-## 3-3 User testing results
+## 3-3 Evaluation & Testing Results
 
-| Task | Findings |
-| ---- | -------- |
-| Task | Findings |
+Link to: [Individual Evaluation](https://github.com/UQdeco3500/Monalisa/wiki/Individual-evaluation)
+
+Testing Results and findings
+
 
 # 4 Design Process

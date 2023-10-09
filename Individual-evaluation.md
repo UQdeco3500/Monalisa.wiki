@@ -78,10 +78,10 @@ Overall evaluation:
 
 3. Task 3: Collect “Monalisa” in your collection
 * They clicked the collect button directly.
-* They said the collect button was easy to understand, and they did not feel any confused.
+* They said the collect button was easy to understand, and they did not feel any confusion.
 
-4. Task 4: Find the “Monalisa” in the collection page
-* They said the collection page was easy to understand they collected which paintings. They did not feel confused how to find Monalisa on this page.
+4. Task 4: Find the “Monalisa” on the collection page
+* They said the collection page was easy to understand they collected which paintings. They did not feel confused about how to find Monalisa on this page.
 * They started to click different emoji on this page.
 * They said they were just curious about what were these features. They felt it was good to know more about Monalisa via each emoji. However, they did not have much interest in seeing the result of voting because they did not care about other people’s thinking very much.
 

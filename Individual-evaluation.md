@@ -90,7 +90,7 @@ Overall evaluation:
 * They said they did not expect the next page would be like this, but after a while, they figured out this page would be like a navigation feature.
 
 Overall evaluation:
-* They felt most pages/features were easy to understand, such as collecting the painting.
+* They felt most pages/features were easy to understand, such as collecting the painting and the description page.
 * They said before voting, the system could show the description first. That could help them know more about painting and choose the right emoji, which matches their feelings.
 * They liked to learn more about painting via different emoji.
 * They may be less interested in the result of voting.

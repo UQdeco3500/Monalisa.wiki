@@ -87,7 +87,7 @@ Overall evaluation:
 
 5. Task 5: Explore the “Flower” artwork next in the art gallery
 * They clicked the flower painting directly, but when they saw the explore page, they looked a little confused. They read and said the words “Explore mode...?”.
-* They said they did not expect the next page would be like this, but after a while, they figured out this page would be like a navigation feature.
+* They said they did not expect the next page would be like this, but after a while, they figured out this page would be like a navigation feature and help them find the painting.
 
 Overall evaluation:
 * They felt most pages/features were easy to understand, such as collecting the painting and the description page.

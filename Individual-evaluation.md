@@ -61,3 +61,36 @@ Overall evaluation:
 * Retaining the 'display of percentage in different emojis' on the collection page is beneficial, as it enhances user engagement by fostering a sense of connection with others.
 * To the user, collecting is somewhat akin to liking a painting. It might be better to change the descriptive word to 'ok' instead of 'collect'.
 * The page that direct the user to the specific paintings is a bit informative, it can be considered that simplifying the content provided to the user more.
+
+# User Test 3
+
+1. Task 1: Interact with and gain further information for the “Monalisa”
+* The participant clicked the collection icon and stayed on that page for a few seconds. Then, the participant clicked the close icon and returned to the map page.
+* They said they wanted to know what features were on this page, so they clicked the collection icon first because it looked bigger than another icon.
+* After that, they clicked on the Monalisa painting. Showing the emoji page, they looked a little surprised. They read the emoji page’s information for a few seconds and chose a neutral emoji. 
+* They said they just did not expect the next page to be the emoji page.
+* On the description page, they thought they finished this task.
+* They said the description page was good and easy to know more about “Monalisa”.
+
+2. Task 2: Express an emotional response to the “Monalisa”
+* They looked like already knew how to finish this task. They clicked the Monalisa painting directly and chose a neutral emoji.
+* They said they chose the neutral emoji because they did not have any feelings about Monalisa; particularly, they did not know about Monalisa very much.
+
+3. Task 3: Collect “Monalisa” in your collection
+* They clicked the collect button directly.
+* They said the collect button was easy to understand, and they did not feel any confused.
+
+4. Task 4: Find the “Monalisa” in the collection page
+* They said the collection page was easy to understand they collected which paintings. They did not feel confused how to find Monalisa on this page.
+* They started to click different emoji on this page.
+* They said they were just curious about what were these features. They felt it was good to know more about Monalisa via each emoji. However, they did not have much interest in seeing the result of voting because they did not care about other people’s thinking very much.
+
+5. Task 5: Explore the “Flower” artwork next in the art gallery
+* They clicked the flower painting directly, but when they saw the explore page, they looked a little confused. They read and said the words “Explore mode...?”.
+* They said they did not expect the next page would be like this, but after a while, they figured out this page would be like a navigation feature.
+
+Overall evaluation:
+* They felt most pages/features were easy to understand, such as collecting the painting.
+* They said before voting, the system could show the description first. That could help them know more about painting and choose the right emoji, which matches their feelings.
+* They liked to learn more about painting via different emoji.
+* They may be less interested in the result of voting.

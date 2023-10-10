@@ -118,3 +118,8 @@ However, although the prototype functionalities are well-perceived by the partic
 4. We will retain our current "collection page" functionality, as it is an essential part of our design. However, responding to the fact that users may like or dislike several paintings in their collection, we may need to add a features which enables users to mark the paintings they like with stars or hearts.
 
 # 4 Design Process
+Based on the extensive feedback and insights gleaned from our prototype testing and evaluation, we are venturing into designing an interactive prototype using Unity. 
+
+1. **More Intuitive Transitions**: As we observed that users required time to acclimate when transitioning between different pages, our Unity design will emphasise intuitive, seamless navigation with clear visual cues. For example, once detect that the user is walking towards an artefact, the pop up screen is activated. This ensures users always know where they are within the application and what they can do next.
+
+2. **Enhanced Feedback Mechanisms**: Building on Unity's robust capabilities, our prototype will provide immediate feedback to users' interactions, furthering their sense of immersion and connection with the art (and other users will be done in future work).

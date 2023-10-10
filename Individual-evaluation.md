@@ -94,3 +94,30 @@ Overall evaluation:
 * They said before voting, the system could show the description first. That could help them know more about painting and choose the right emoji, which matches their real feelings.
 * They liked to learn more about painting via different emoji.
 * They may be less interested in the result of voting.
+
+# User Test 4
+
+1. Task 1: Interact with and gain further information for the “Monalisa”
+* The user clicked the dot for "Monalisa" on the wall, and the pop-up window of choosing emoji made her confused as she didn't find where to gain futher information for the "Monalisa".
+* The user closed the pop-up window and tried to find information page for "Monalisa". However, user failed. She reopened the pop-up page and chose a happy face.
+* Then, the user was surprised to gain further information after choosing the emoji.
+* The user clicked the back button and chose other emoji to see what would happen.
+
+2. Task 2: Express an emotional response to the “Monalisa”
+* The user said she already done this in task 1. And she said it's a good idea to gain different information from different emoji.
+
+3. Collect “Monalisa” in your collection
+* The user clicked the "collection" button and successfully jumped to collection page.
+
+4. Task 4: Find the “Monalisa” on the collection page
+* The user found "Monalisa" on the collection page and noticed that this page would record the emoji she selected. 
+* User went back to the first page and selected other emoji to see what would happen.
+
+5. Task 5: Explore the “Flower” artwork next in the art gallery
+* In the collection page, user click flower painting and jumped to the explore page.
+* In explore page, she said this page clearly show where the painting is and how to find the painting.
+
+Overall evaluation:
+* The overall design of interaction in fine. Users can easily understand the meaning of each button and successfully jump to next page.
+* User said it would be helpful to add a simple description before voting.
+* User want to know if the painting has ever been collected. So, the pop-up window can has a icon or word to tell user if the have collected this painting.

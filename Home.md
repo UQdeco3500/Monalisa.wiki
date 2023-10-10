@@ -102,7 +102,8 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 ## 3-3 Evaluation & Testing Results
 
 Link to: [Individual Evaluation](https://github.com/UQdeco3500/Monalisa/wiki/Individual-evaluation)
-<img width="1202" alt="Figma_mid_fidelity" src="https://github.com/UQdeco3500/Monalisa/assets/110900572/ba51a23d-f5e0-4f19-a5da-1efa477a9ed7">
+<img width="690" alt="截圖 2023-10-10 下午3 59 38" src="https://github.com/UQdeco3500/Monalisa/assets/110900572/010d22ec-35e9-4a7d-b064-b08331f2b66d">
+
 
 
 ### Testing Results and changes

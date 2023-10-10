@@ -9,7 +9,9 @@ Our target group isn't just defined by their age; `we're focusing on young visit
 
 Traditional barriers to engagement in art galleries include lack of prior art knowledge, perceived elitism, and a passive viewing experience. `Our project aims to leverage mobile technology to provide an interactive guide that customizes information based on user preferences and prior art knowledge, thereby making the art experience more accessible and engaging.`
 
-To ensure our project does no harm, we will incorporate [`ethical considerations`](https://github.com/UQdeco3500/Monalisa/wiki#ethical-considerations) into each phase of development. We are committed to conducting a series of `pre-tests`, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications of our solution. Feedback from this pilot will be used to refine the system before further implementation.
+To ensure our project does no harm, we will incorporate [`ethical considerations`](https://github.com/UQdeco3500/Monalisa/wiki#ethical-considerations) into each phase of development. We are committed to conducting a series of `pre-tests`, initially within our project team and subsequently on a smaller public scale, to rigorously evaluate both the effectiveness and ethical implications o
+<img width="809" alt="截圖 2023-10-10 下午3 58 14" src="https://github.com/UQdeco3500/Monalisa/assets/110900572/fc169a52-d95a-438b-a485-5a486208317d">
+f our solution. Feedback from this pilot will be used to refine the system before further implementation.
 
 ### Ethical Considerations:
 #### Privacy
@@ -100,6 +102,8 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 ## 3-3 Evaluation & Testing Results
 
 Link to: [Individual Evaluation](https://github.com/UQdeco3500/Monalisa/wiki/Individual-evaluation)
+<img width="1202" alt="Figma_mid_fidelity" src="https://github.com/UQdeco3500/Monalisa/assets/110900572/ba51a23d-f5e0-4f19-a5da-1efa477a9ed7">
+
 
 ### Testing Results and changes
 

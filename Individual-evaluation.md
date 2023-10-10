@@ -91,7 +91,7 @@ Overall evaluation:
 
 Overall evaluation:
 * They felt most pages/features were easy to understand, such as collecting the painting and the description page.
-* They said before voting, the system could show the description first. That could help them know more about painting and choose the right emoji, which matches their real feelings.
+* They said if the system could show the description before the voting, it could help them know more about painting and choose the right emoji, which matched their real feelings.
 * They liked to learn more about painting via different emoji.
 * They may be less interested in the result of voting.
 

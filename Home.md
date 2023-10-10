@@ -122,4 +122,11 @@ Based on the extensive feedback and insights gleaned from our prototype testing 
 
 1. **More Intuitive Transitions**: As we observed that users required time to acclimate when transitioning between different pages, our Unity design will emphasise intuitive, seamless navigation with clear visual cues. For example, once detect that the user is walking towards an artefact, the pop up screen is activated. This ensures users always know where they are within the application and what they can do next.
 
+https://github.com/UQdeco3500/Monalisa/assets/92884378/6c62d8e9-dd5f-4fea-95cd-6ffc23bfcde0
+
 2. **Enhanced Feedback Mechanisms**: Building on Unity's robust capabilities, our prototype will provide immediate feedback to users' interactions, furthering their sense of immersion and connection with the art (and other users will be done in future work).
+
+https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3081c72fc63e
+
+
+

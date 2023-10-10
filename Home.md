@@ -99,7 +99,12 @@ We conducted user testing utilising the 'Think Aloud' method, which allowed us t
 
 Link to: [Individual Evaluation](https://github.com/UQdeco3500/Monalisa/wiki/Individual-evaluation)
 
-Testing Results and findings
+### Testing Results and changes
 
+* Overall findings in evaluation
+In our testing, the majority of participants found the prototype design to be quite intuitive and easy to comprehend. Particularly, the 'Emoji pop-up' and 'percentage of emoji' features received considerably positive feedback. This is because participants believed that these designs enhanced their engagement and experience in the art gallery. We observed that most participants did not anticipate these features, and these novel elements brought a delightful interactive effect during their exhibition visit. For instance, as users explored different art pieces, the pop-up emojis provided them with direct and instant feedback and allowed them to feel the 'presence' of other users interacting with the artworks at the same time. Moreover, such unexpected interactive elements might arouse users’ curiosity, prompting them to spend more time exploring and understanding each piece in the gallery. Thus, we believe that this innovative approach, which combines 'social' and 'mobile', will enhance audience participation and satisfaction.
+
+* Changes in prototype
+We may need to consider some instructions to assist first-time users because we noticed that some users might be slightly confused by certain unexpected features. For example, when users attempted to interact with the 'Mona Lisa' painting to gain further details, they were unexpectedly met with an emoji pop-up window asking their reaction. Additionally, as users explored the 'explore page,' the majority found they needed extra time to adapt and understand the new interface since the information display diverged from their previous experiences. Therefore, we believe it is crucial to consider incorporating clear and  guiding descriptions or operational prompts next to some specific features. It can provide users with additional information to refer to as they navigate through the features, thereby enhancing their usability experience.
 
 # 4 Design Process

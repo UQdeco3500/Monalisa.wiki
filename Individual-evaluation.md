@@ -114,8 +114,9 @@ Overall evaluation:
 * User went back to the first page and selected other emoji to see what would happen.
 
 5. Task 5: Explore the “Flower” artwork next in the art gallery
-* In the collection page, user click flower painting and jumped to the explore page.
-* In explore page, she said this page clearly show where the painting is and how to find the painting.
+* User took a few second to consider where to explore the "Flower" artwork. She went to the collection page and observed other transparent painting.
+* User finally found the painting named "Flower". She clicked the flower painting and jumped to the explore page.
+* In explore page, she said this page clearly show where the painting is and how to find the painting. She also said the small map in the lower left corner help her to find the path.
 
 Overall evaluation:
 * The overall design of interaction in fine. Users can easily understand the meaning of each button and successfully jump to next page.

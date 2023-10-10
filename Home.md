@@ -86,6 +86,8 @@ Our portable device can offer location-based services that modify both the infor
 
 # 3 Stand-Up Two
 ## 3-1 Mid fidelity prototype
+Link to:[Mid fidelity prototype](https://www.figma.com/file/n1EUlLJ4rC3tpwfTVueJDN/DECO3500-Monalisa?type=design&node-id=0%3A1&mode=design&t=KL61HapQpJqVcamh-1) 
+
 ## 3-2 User Testing
 We conducted user testing utilising the 'Think Aloud' method, which allowed us to gain further insights into the user experience. This approach enabled participants to verbalize their thoughts, emotions, and decision-making processes actively and spontaneously while interacting with our prototype. By carefully analyzing their feedback, we were able to understand the clarity and helpfulness of our current solution from the perspective of our target users. The tasks set for users are as follows:
 

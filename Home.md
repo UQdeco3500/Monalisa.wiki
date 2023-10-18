@@ -127,7 +127,7 @@ Our design process extended through the entire semester, including:
 3. Creating [sketch](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#2-5-sketches-of-low-fidelity-prototype) from the insights and findings in user research.
 4. Developing [mid-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#3-1-mid-fidelity-prototype)
 5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing). We discovered that user responses were predominantly positive, particularly regarding the feature of expressing their emotions through emojis. Based on the feedback, we made several iterations, including the capability to adjust lighting levels on the interface.
-6. [Final development](https://github.com/UQdeco3500/Monalisa/wiki#4-2-development-in-final-product)
+6. Iterated the prototypes based on the user testing and conducting [Final development](https://github.com/UQdeco3500/Monalisa/wiki#4-2-development-in-final-product)
 
 Detailed information on each stage can be found in this WIKI document.
 

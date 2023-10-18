@@ -39,7 +39,8 @@ Overall evaluation:
 
 2. Task 2: Express an emotional response to the “Monalisa”
 * The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up at this page. 
-* Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction.”
+* However, the user advised that it improve its atmosphere by adding the lights or adjusting the brights.
+* Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction. And there is a thing that is I think it can improve its atmosphere so that I can feel more engaged in the art gallery and interact with the paintings more if I am in a dark exhibition room.”
 
 3. Task 3: Collect “Monalisa” in your collection
 * The user was somewhat confused about collecting the painting because he did not think he wanted to collect it and showed low interest in this painting.
@@ -61,6 +62,7 @@ Overall evaluation:
 * Retaining the 'display of percentage in different emojis' on the collection page is beneficial, as it enhances user engagement by fostering a sense of connection with others.
 * To the user, collecting is somewhat akin to liking a painting. It might be better to change the descriptive word to 'ok' instead of 'collect'.
 * The page that direct the user to the specific paintings is a bit informative, it can be considered that simplifying the content provided to the user more.
+* The user expressed concern that the screen's brightness in a dimly in exhibition room might affect the viewing experience. He suggested implementing a feature that allows users to adjust the screen's brightness to enhance the ambiance and appreciation of the art.
 
 # User Test 3
 

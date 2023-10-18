@@ -122,8 +122,8 @@ However, although the prototype functionalities are well-perceived by the partic
 
 ## Main Design Process
 Our design process extended through the entire semester, including:
-1. Conducting user research through [Observation](https://github.com/UQdeco3500/Monalisa/wiki#observation) 
-2. Conducting user research through [Interview](https://github.com/UQdeco3500/Monalisa/wiki#2-3-interview-questions)
+1. Conducting user research through [observation](https://github.com/UQdeco3500/Monalisa/wiki#observation) 
+2. Conducting user research through [interview](https://github.com/UQdeco3500/Monalisa/wiki#2-3-interview-questions)
 3. Creating [sketch](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#2-5-sketches-of-low-fidelity-prototype)
 4. Developing [mid-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#3-1-mid-fidelity-prototype)
 5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing)

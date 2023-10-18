@@ -119,6 +119,19 @@ However, although the prototype functionalities are well-perceived by the partic
 5. To allow users more control over their personal experience when viewing the artwork on the device, we are adding a sliding bar to dim down or brighten up the light (on the digital interface) for the users to toggle according to what is most convenient to their eyes. And it will also ensure an appropriate ambiance and brightness for each exhibition room in the art galleries.
 
 # 4 Design Process
+
+## Main Design Process
+Our design process extended through the entire semester, including:
+1. Conducting user research through [Observation](https://github.com/UQdeco3500/Monalisa/wiki#observation) 
+2. Conducting user research through [Interview](https://github.com/UQdeco3500/Monalisa/wiki#2-3-interview-questions)
+3. Creating [sketch](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#2-5-sketches-of-low-fidelity-prototype)
+4. Developing [mid-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#3-1-mid-fidelity-prototype)
+5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing)
+6. Final development
+Detailed information on each stage can be found in this WIKI document.
+
+## Development in final product
+
 Based on the extensive feedback and insights gleaned from our prototype testing and evaluation, we are venturing into designing an interactive prototype using Unity. 
 
 1. **More Intuitive Transitions**: As we observed that users required time to acclimate when transitioning between different pages, our Unity design will emphasise intuitive, seamless navigation with clear visual cues. For example, once detect that the user is walking towards an artefact, the pop up screen is activated. This ensures users always know where they are within the application and what they can do next.

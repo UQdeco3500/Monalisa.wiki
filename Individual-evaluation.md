@@ -40,7 +40,7 @@ Overall evaluation:
 2. Task 2: Express an emotional response to the “Monalisa”
 * The user was able to give a response to the painting because it is intuitive for him to understand the purpose of the emoji pop-up at this page. 
 * However, the user advised that it improve its atmosphere by adding the lights or adjusting the brights.
-* Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction. And there is a thing that is I think it can improve its atmosphere so that I can feel more engaged in the art gallery and interact with the paintings more if I am in a dark exhibition room.”
+* Think Aloud: “I don’t have many interests in ‘Mona Lisa‘, so I think I will give it a neutral reaction. There is a thing I would like to suggest in here is to enhance the ambiance, perhaps by adjusting the lighting or adding features. Maybe it could make the art gallery more engaging and prevent discomfort from harsh lighting for users, especially in dark exhibition rooms.“
 
 3. Task 3: Collect “Monalisa” in your collection
 * The user was somewhat confused about collecting the painting because he did not think he wanted to collect it and showed low interest in this painting.

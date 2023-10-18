@@ -120,7 +120,7 @@ However, although the prototype functionalities are well-perceived by the partic
 
 # 4 Design Process
 
-## Main Design Process
+## 4-1 Main Design Process
 Our design process extended through the entire semester, including:
 1. Conducting user research through [observation](https://github.com/UQdeco3500/Monalisa/wiki#observation)  for exploring insights into visitor behavior in art galleries, especially regarding their interaction with the provided technology and various engagement tools.
 2. Conducting user research through [interview](https://github.com/UQdeco3500/Monalisa/wiki#2-3-interview-questions). At this stage, our system is designed to enhance social interaction with features such as a `social sharing playground`, where visitors can discuss artworks with peers.
@@ -131,7 +131,7 @@ Our design process extended through the entire semester, including:
 
 Detailed information on each stage can be found in this WIKI document.
 
-## Development in final product
+## 4-2 Development in final product
 
 Based on the extensive feedback and insights gleaned from our prototype testing and evaluation, we are venturing into designing an interactive prototype using Unity. 
 

@@ -131,17 +131,73 @@ Our design process extended through the entire semester, including:
 
 Detailed information on each stage can be found in this WIKI document.
 
-## 4-2 Development in final product
+## 4-2 Overall Project Summary
+
+Context: Art galleries
+Target Audience: Novice and young visitors who are not familiar with art
+Aim:
+* Enhance the art gallery experience with more digital interactivity.
+* Guide users through the fundamentals art in a simple, straightforward manner.
+How:
+* Provide selected, personalized pieces of information for each visitor based on the feedback they give, as opposed to overwhelming them with the entire background story.
+* Help visitors navigate the gallery with a 3D map interface on a portable device.
+* Create a shared experience by enabling visitors to view other people's impressions on the artworks.
+Mobile Aspect:
+* Location-specific (only usable within the art gallery)
+* Context-aware
+Social Aspect:
+* Synchronous use (individual feedbacks are tabulated and the percentages are shown to all visitors)
+
+## 4-3 Evolution of Ideas and Justification
+
+1. Change in target user group
+
+At first, we fixed our focus on developing this project for users in a certain age range. After receiving feedback from the teaching team following Week 6 presentation, who suggested that we should have a more quality-based user group, we decided to change our target audience to young people who have little knowledge of art instead. This decision is supported by the following literature reviews.
+
+* The amount of opportunities and exposure towards art instruction, museums, workshops, and such, an individual receives will influence their aesthetic response (Salkind & Salkind, 1997).
+* While gender alone, and both gender and age, show significant difference in aesthetic preference, age on its own does not have the same effect (Salkind & Salkind, 1997).
+* There is a lack of sense of belonging and inclusion among young people in art galleries due to feelings of not being cultured, educated, or sophisticated enough (Mason & McCarthy, 2006).
+
+2. Change in the mechanism of artwork suggesting for users
+
+Initially, we thought that after a user viewed an artwork, the system should direct them to another piece that has similarities with the previous one. However, the teaching team pointed out that this contradicts the nature of learning about art, which is to explore, and is therefore too restrictive. Taking this into account, we decided to allow users the freedom to choose by themselves which artwork they want to view next. This change was also established on the following literature research.
+
+* Preference is a complex matter and is determined by many different aspects, including but not limited to cultural values and past experiences (Salkind & Salkind, 1997).
+* "All art is in part about other art" (Barrett, 2000, p. 6).
+
+3. Introduction of a social functionality to the system
+
+When we first developed a concept for our project, it was very much mobile but lacking the social aspect. We decided that a way to make art gallery visits a shared experience among visitors, we could collect their thoughts about the artworks and make them visible to other visitors. This was the thought process behind our emoji reaction page idea. The decision was based on the following literature reviews.
+
+* It is important to involve people in interpreting art, and the interpretation of art is a communal experience (Barrett, 2000).
+* "To interpret a work of art is to respond to it", and "feelings are guides to interpretations" (Barrett, 2000, p. 6).
+* For the younger generation, exploring an art gallery goes beyond simply appreciating artistic creations (Suess, 2018).
+* Young people show desires for virtual gallery tours and in-gallery activities they can participate in (Mason & McCarthy, 2006).
+
+## 4-4 Development in final product
 
 Based on the extensive feedback and insights gleaned from our prototype testing and evaluation, we are venturing into designing an interactive prototype using Unity. 
 
-1. **More Intuitive Transitions**: As we observed that users required time to acclimate when transitioning between different pages, our Unity design will emphasise intuitive, seamless navigation with clear visual cues. For example, once detect that the user is walking towards an artefact, the pop up screen is activated. This ensures users always know where they are within the application and what they can do next.
+1. **More Intuitive Transitions**: As we observed that users required time to acclimate when transitioning between different pages, our Unity design will emphasize intuitive, seamless navigation with clear visual cues. For example, once detect that the user is walking towards an artefact, the pop up screen is activated. This ensures users always know where they are within the application and what they can do next.
 
 https://github.com/UQdeco3500/Monalisa/assets/92884378/6c62d8e9-dd5f-4fea-95cd-6ffc23bfcde0
 
 2. **Enhanced Feedback Mechanisms**: Building on Unity's robust capabilities, our prototype will provide immediate feedback to users' interactions, furthering their sense of immersion and connection with the art (and other users will be done in future work).
 
 https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3081c72fc63e
+
+## 4-5 Limitations
+
+## 4-6 Team Task Allocation
+
+## 4-7 References
+
+Barrett, T. (2000). Studies invited lecture: About art interpretation for art education. Studies in art education, 42(1), 5-19. https://doi.org/10.1080/00393541.2000.11650471
+Mason, D. D. M., & McCarthy, C. (2006). “The feeling of exclusion”: Young peoples’ perceptions of art galleries. Museum Management and Curatorship, 21(1), 20–31. https://doi.org/10.1080/09647770600402101
+Salkind, L., & Salkind, N. J. (1997). Gender and Age Differences in Preference for Works of Art. Studies in Art Education, 38(4), 246–256. https://doi.org/10.1080/00393541.1997.11650013
+Suess, A. (2018). Instagram and art gallery visitors: Aesthetic experience, space, sharing and implications for educators. Australian Art Education, 39(1), 107-122.
+
+
 
 
 

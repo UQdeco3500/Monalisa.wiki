@@ -200,7 +200,7 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 3. Sketching: all team members
 4. User Testing: Chun-Ying, Siang-Yao, Xiyao, Helena
 5. Prototype
-* Figma: Xiyao Chen, Helena
+* Figma: Xiyao, Helena, Chun-Ying, Siang-Yao
 * Unity: Lin Tseng
 * HTML: Helena, Chun-Ying
 * CSS, JavaScript: Lin Tseng

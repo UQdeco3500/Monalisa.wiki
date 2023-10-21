@@ -134,17 +134,22 @@ Detailed information on each stage can be found in this WIKI document.
 ## 4-2 Overall Project Summary
 
 Context: Art galleries
+
 Target Audience: Novice and young visitors who are not familiar with art
+
 Aim:
 * Enhance the art gallery experience with more digital interactivity.
 * Guide users through the fundamentals art in a simple, straightforward manner.
+
 How:
 * Provide selected, personalized pieces of information for each visitor based on the feedback they give, as opposed to overwhelming them with the entire background story.
 * Help visitors navigate the gallery with a 3D map interface on a portable device.
 * Create a shared experience by enabling visitors to view other people's impressions on the artworks.
+
 Mobile Aspect:
 * Location-specific (only usable within the art gallery)
 * Context-aware
+
 Social Aspect:
 * Synchronous use (individual feedbacks are tabulated and the percentages are shown to all visitors)
 

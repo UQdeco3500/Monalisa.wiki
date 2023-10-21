@@ -195,6 +195,27 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 
 ## 4-6 Team Task Allocation
 
+1. Observation: all team members
+2. Interviews: all team members
+3. Sketching: all team members
+4. User Testing: Chun-Ying, Siang-Yao, Xiyao, Helena
+5. Prototype
+* Figma: Xiyao Chen, Helena
+* Unity: Lin Tseng
+* HTML: Helena, Chun-Ying
+* CSS, JavaScript: Lin Tseng
+* Research on painting background stories: Helena
+6. Literature Research: Helena, Chun-Ying
+7. Poster
+* Design: Siang-Yao, Chun-Ying
+* Content: Chun-Ying, Helena
+8. Promotional Video: Xiyao
+9. Week 6 Presentation
+* Slides: all team members
+* Speaker: Lin Tseng
+10. Github Maintenance: all team members
+
+
 ## 4-7 References
 
 Barrett, T. (2000). Studies invited lecture: About art interpretation for art education. Studies in art education, 42(1), 5-19. https://doi.org/10.1080/00393541.2000.11650471

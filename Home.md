@@ -204,7 +204,7 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 * Unity: Lin Tseng
 * HTML: Helena, Chun-Ying
 * CSS, JavaScript: Lin Tseng
-* Research on painting background stories: Helena
+* Gathering painting information: Helena
 6. Literature Research: Helena, Chun-Ying
 7. Poster
 * Design: Siang-Yao, Chun-Ying

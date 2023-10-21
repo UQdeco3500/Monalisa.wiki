@@ -198,8 +198,11 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 ## 4-7 References
 
 Barrett, T. (2000). Studies invited lecture: About art interpretation for art education. Studies in art education, 42(1), 5-19. https://doi.org/10.1080/00393541.2000.11650471
+
 Mason, D. D. M., & McCarthy, C. (2006). “The feeling of exclusion”: Young peoples’ perceptions of art galleries. Museum Management and Curatorship, 21(1), 20–31. https://doi.org/10.1080/09647770600402101
+
 Salkind, L., & Salkind, N. J. (1997). Gender and Age Differences in Preference for Works of Art. Studies in Art Education, 38(4), 246–256. https://doi.org/10.1080/00393541.1997.11650013
+
 Suess, A. (2018). Instagram and art gallery visitors: Aesthetic experience, space, sharing and implications for educators. Australian Art Education, 39(1), 107-122.
 
 

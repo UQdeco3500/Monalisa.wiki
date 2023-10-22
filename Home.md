@@ -193,6 +193,9 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 
 ## 4-5 Limitations
 
+1. The study was limited to art galleries in the Brisbane area, especially QAGOMA and UQ Museum. Therefore, further research may need to be done to reaffirm the effectiveness design implementation we came up with if it was to be applied in a wider scale.
+2. Our study did not cover digital art installments or collections.
+
 ## 4-6 Team Task Allocation
 
 1. Observation: all team members
@@ -214,7 +217,6 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 * Slides: all team members
 * Speaker: Lin Tseng
 10. Github Maintenance: all team members
-
 
 ## 4-7 References
 

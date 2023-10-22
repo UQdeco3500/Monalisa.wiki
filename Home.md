@@ -129,7 +129,7 @@ Our design process extended through the entire semester, including:
 5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing). We discovered that user responses were predominantly positive, particularly regarding the feature of expressing their emotions through emojis. Based on the feedback, we made several iterations, including the capability to adjust lighting levels on the interface.
 6. Iterated the prototypes based on the user testing and conducting [Final development](https://github.com/UQdeco3500/Monalisa/wiki#4-2-development-in-final-product)
 
-Detailed information on each stage is available in the records of each stand-up meeting.
+Detailed information for each stage is accessible through the records of the stand-up meetings.
 
 ## 4-2 Overall Project Summary
 

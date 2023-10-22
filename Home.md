@@ -123,10 +123,23 @@ However, although the prototype functionalities are well-perceived by the partic
 ## 4-1 Main Design Process
 Our design process extended through the entire semester, including:
 1. Conducting user research through [observation](https://github.com/UQdeco3500/Monalisa/wiki#observation)  for exploring insights into visitor behavior in art galleries, especially regarding their interaction with the provided technology and various engagement tools.
+
+We found several aspects as follows:
+* Navigational Assistance: Visitors can access a digital gallery map by scanning a QR code at the entrance, and exhibition flyers are also available.
+* Informational Resources: Specific artworks feature website URLs, directing to online content that provides further details about the pieces or the artists.
+* Social Engagement Initiatives: The gallery offers drawing materials to enhance visitor interaction, and encourages sharing on social media using designated hashtags.
+
 2. Conducting user research through [interview](https://github.com/UQdeco3500/Monalisa/wiki#2-3-interview-questions). At this stage, our system is designed to enhance social interaction with features such as a `social sharing playground`, where visitors can discuss artworks with peers.
-3. Creating [sketch](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#2-5-sketches-of-low-fidelity-prototype) from the insights and findings in user research.
+
+We identified several key aspects as follows:
+* Underscore the psychological values that visitors prioritize for a fulfilling art gallery experience.
+* Assess the level of interest among visitors regarding the adoption of advanced technology within art galleries.
+
+3. Creating [sketch](https://github.com/UQdeco3500/Monalisa/wiki/Sketches-of-low%E2%80%90fidelity-prototype) and [low-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#2-5-sketches-of-low-fidelity-prototype) based on the insights and findings in user research.
 4. Developing [mid-fidelity prototypes](https://github.com/UQdeco3500/Monalisa/wiki#3-1-mid-fidelity-prototype)
-5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing). We discovered that user responses were predominantly positive, particularly regarding the feature of expressing their emotions through emojis. Based on the feedback, we made several iterations, including the capability to adjust lighting levels on the interface.
+5. Conducting [user testing](https://github.com/UQdeco3500/Monalisa/wiki#3-2-user-testing). 
+* We discovered that user responses were predominantly positive, particularly regarding the feature of expressing their emotions through emojis. 
+* Based on the feedback received, we made several iterations, including adding the capability to adjust lighting levels on the interface and providing instructions for new users.
 6. Iterated the prototypes based on the user testing and conducting [Final development](https://github.com/UQdeco3500/Monalisa/wiki#4-2-development-in-final-product)
 
 Detailed information for each stage is accessible through the records of the stand-up meetings.

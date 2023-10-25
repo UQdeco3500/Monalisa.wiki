@@ -124,15 +124,15 @@ For those who've ever felt disoriented in a vast gallery, the Monalisa is a game
 
 Monalisa, evolves from being a mere electronic companion to an integral part of the art appreciation process. It bridges the gap between novice explorers and seasoned aficionados, making the world of art relatable, engaging, and deeply personal. All in all, Monalisa doesn't merely present art; it immerses you in it. It's not about observing from a distance, but feeling, connecting, and engaging with every brushstroke. In the words of the creators, with Monalisa, you don't just see art – you feel it.
 
-## User Evaluation of the final prototype
-Three participants, namely Olivia, Gina, and Hung, participated in a user testing session for the Monalisa prototype portable device. Employing the 'think aloud' method, they evaluated its functionalities based on the following tasks:
+## [User Testing Evaluation](https://github.com/UQdeco3500/Monalisa/wiki#6-user-evaluation-of-the-final-prototype)
+Three participants, namely [Olivia](https://github.com/UQdeco3500/Monalisa/wiki#olivias-testing), [Gina](https://github.com/UQdeco3500/Monalisa/wiki#ginas-testing), and [Hung](https://github.com/UQdeco3500/Monalisa/wiki#hungs-testing), participated in a user testing session for the Monalisa prototype portable device. Employing the 'think aloud' method, they evaluated its functionalities based on the following tasks:
 1. Selecting their preferred emoji.
 2. Adding an artwork to their personal collection.
 3. Switching to an alternative emoji.
 4. Revisiting the collection page to observe any modifications.
 5. Navigating the integrated 3D map to locate an artwork in an adjoining museum room."
 
-**User Testing Results for Monalisa Device**
+### **User Testing Results for Monalisa Device**
 
 The testing results from the Monalisa Device reveal positive feedback from the majority of the users, with some areas for improvement. The users' experiences indicate that the device's interface is intuitive for the most part, with a few suggestions to enhance usability.
 
@@ -143,7 +143,7 @@ The testing results from the Monalisa Device reveal positive feedback from the m
 
 3. **Live Updates:** The instant feedback and percentage updates on the collection page stood out as a positive aspect of the device. Users seemed to appreciate the real-time feedback, which seems to enhance their engagement levels.
 
-4. **Emoji Flexibility:** All users were able to easily switch between different emojis, showing the system's adaptability to changing user preferences.
+4. **Flexibility:** All users were able to easily switch between different emojis, showing the system's adaptability to changing user preferences.
 
 ### **Areas for Improvement**
 1. **3D Map Navigation:** 

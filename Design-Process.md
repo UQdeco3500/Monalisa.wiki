@@ -92,14 +92,14 @@ After receiving feedback from Professor Lorna, it became clear that a Unity webs
 
 From the moment it's handed over to visitors stepping into the art world for the first time, it's evident that Monalisa is not just another electronic gadget. Designed with simplicity in mind, the device springs to life when in proximity to an artwork. Rather than overwhelming users with complex operations, Monalisa simplifies the interaction to a fundamental human emotion. It asks, "How does this painting make you feel?" - encapsulating the core essence of art appreciation.
 
-<img height="370" alt="Picture 1" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/7a4a42a6-1bf6-4a61-96a4-44768602c594">
+<img width="1512" alt="Picture 1" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/7a4a42a6-1bf6-4a61-96a4-44768602c594">
 
 2. **Personalized Art Insights**
 
 Monalisa’s brilliance lies not just in its ability to register feelings, but also in its capability to respond to them. After the user selects an emotion, be it happiness, sadness, anger, or neutrality, the device tailors its feedback accordingly. This means the information Stephanie receives is not just generic. It’s attuned to her emotional response, allowing a richer and deeper connection with the artwork.
 
-<img height="370" alt="Picture 2" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/753cac48-ad2e-4499-aa4e-ae64bdcafbc3">
-<img height="370" alt="Picture 3" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/0cd6244f-7686-467c-80ce-eb7c1626a037">
+<img width="1512" alt="Picture 2" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/753cac48-ad2e-4499-aa4e-ae64bdcafbc3">
+<img width="1512" alt="Picture 3" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/0cd6244f-7686-467c-80ce-eb7c1626a037">
 
 3. **A Collective Artistic Pulse**
 
@@ -107,7 +107,7 @@ Yet, the Monalisa's prowess doesn't stop at personal interactions. As demonstrat
 
 <img height="370" alt="Screenshot 2023-10-25 at 6 21 12 pm" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/38929839-d6f1-4820-b015-45e33057f52d">
 
-<img height="370" alt="Picture 4" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1089430f-4154-4fbf-9e70-7fa3757c23b9">
+<img width="1512" alt="Picture 4" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1089430f-4154-4fbf-9e70-7fa3757c23b9">
 
 Moreover, when users clicks into each pairing on the collection page, they are able to see the most detailed description of the paintings. (Based on User evaluation) 
 
@@ -118,9 +118,9 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/0b5d516c-6718-4b91-9120-3
 
 For those who've ever felt disoriented in a vast gallery, the Monalisa is a game-changer. Its integrated 3D map, with a video manual (User evaluation results) and vivid detailing, ensures that every artwork, no matter how remotely placed, is accessible. The user can seamless navigation from one high-rated artwork to another is testimony to this impeccable feature.
 
-<img height="370" alt="Screenshot 2023-10-25 at 6 29 59 pm" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1a7dc013-eea2-46d6-b650-e06a01b5159a">
+<img width="1512" alt="Screenshot 2023-10-25 at 6 29 59 pm" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1a7dc013-eea2-46d6-b650-e06a01b5159a">
 
-<img height="370" alt="Picture 5" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1918621f-0e03-4ae1-a0c9-e70fbc2277f2">
+<img width="1512" alt="Picture 5" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1918621f-0e03-4ae1-a0c9-e70fbc2277f2">
 
 Monalisa, evolves from being a mere electronic companion to an integral part of the art appreciation process. It bridges the gap between novice explorers and seasoned aficionados, making the world of art relatable, engaging, and deeply personal. All in all, Monalisa doesn't merely present art; it immerses you in it. It's not about observing from a distance, but feeling, connecting, and engaging with every brushstroke. In the words of the creators, with Monalisa, you don't just see art – you feel it.
 

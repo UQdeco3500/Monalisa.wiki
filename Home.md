@@ -218,7 +218,7 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 5. Prototype
 * Figma: Xiyao, Helena, Chun-Ying, Siang-Yao
 * Unity: Lin Tseng
-* HTML: Lin Tseng, Helena, Chun-Ying
+* HTML: Lin Tseng
 * CSS, JavaScript: Lin Tseng
 * Gathering painting information: Helena
 6. Literature Research: Helena, Chun-Ying

@@ -209,6 +209,6 @@ Hung used the 3D map and located the artwork, although it took him a bit longer 
 ## Brochure
 ![Mona Lisa Brochure](https://github.com/UQdeco3500/Monalisa/assets/92884378/304fd3c4-9c8d-4633-9a96-b9d4bcf72529)
 
-## Video
+## Kick Start Video
 https://drive.google.com/file/d/1J-QH6aU0dtzRHwMjgyxTcR595LB3l-GT/view?usp=share_link
 

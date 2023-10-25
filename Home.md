@@ -123,7 +123,7 @@ The Monalisa isn't just a solitary experience. As seen with multiple users inter
 **Activity Traces & Synchronous Interaction:** 
 The device's instantaneous display of collective feedback provides a transparent activity trace, offering insights into the prevailing sentiment of visitors regarding specific artworks. This synchronous interaction ensures that users are always privy to the most recent and relevant information, fostering an environment of shared experiences.
 
-**Place/Space & Location-dependence:** 
+**Location-dependence:** 
 In the vast expanse of an art gallery, the Monalisa device bridges the gap between place and space. Its 3D mapping feature ensures that users are not merely wandering aimlessly but are purposefully directed. This location-dependence ensures visitors can efficiently navigate the gallery, turning the space into a meaningful place of discovery.
 
 **Relative/Absolute Location:** 

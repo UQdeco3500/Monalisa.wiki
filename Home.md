@@ -112,6 +112,27 @@ However, although the prototype functionalities are well-perceived by the partic
 # 4 Design Process
 [The link to the Design Process](https://github.com/UQdeco3500/Monalisa/wiki/Design-Process)
 
+**The Monalisa Device **
+
+In the dynamic setting of the modern art gallery, the need for technologies that foster a seamless interactive experience is more prominent than ever. The Monalisa device, in its elegance and simplicity, is engineered to reshape the way visitors engage with art, underpinned by an array of theoretical concepts.
+
+**Awareness & Location-awareness:** 
+As visitors traverse the spacious confines of the UQ Art Gallery, the Monalisa device demonstrates a keen sense of location-awareness. When the user approached a painting, the device was instantly triggered, showcasing its inherent capability to recognize the user's proximity to specific artworks. This fosters immediate, contextual interaction, enhancing the visitor's awareness of their surroundings and the art in front of them.
+
+**Coordination & Collaboration:** 
+The Monalisa isn't just a solitary experience. As seen with multiple users interaction, this device allows for a unique blend of coordination and collaboration among users. The collection page, showcasing the collective emotional feedback of all Monalisa users, facilitates this social interactivity, building a community of art enthusiasts who can share and compare their experiences in real-time.
+
+**Activity Traces & Synchronous Interaction:** 
+The device's instantaneous display of collective feedback provides a transparent activity trace, offering insights into the prevailing sentiment of visitors regarding specific artworks. This synchronous interaction ensures that users are always privy to the most recent and relevant information, fostering an environment of shared experiences.
+
+**Place/Space & Location-dependence:** 
+In the vast expanse of an art gallery, the Monalisa device bridges the gap between place and space. Its 3D mapping feature ensures that users are not merely wandering aimlessly but are purposefully directed. This location-dependence ensures visitors can efficiently navigate the gallery, turning the space into a meaningful place of discovery.
+
+**Relative/Absolute Location:** 
+Monalisa's 3D map doesn't just pinpoint the artworks' locations; it provides a relative understanding of the user's current position in conjunction with other points of interest. Whether a visitor wishes to approach an artwork based on its emotional feedback or its aesthetic allure, the device seamlessly guides them with both relative and absolute location insights.
+
+In conclusion, the Monalisa device is not just another piece of technology; it's an experience enhancer, steeped in theoretical foundations. By intertwining concepts of the location framework, it promises visitors an art exploration journey that is both personal and communal, immersive, and enlightening.
+
 # 5 Ethical Consideration
 [The link to the Ethical considerations](https://github.com/UQdeco3500/Monalisa/wiki/Ethical-Consideration)
 

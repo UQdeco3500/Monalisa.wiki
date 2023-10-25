@@ -112,7 +112,7 @@ However, although the prototype functionalities are well-perceived by the partic
 # 4 Design Process
 [The link to the Design Process](https://github.com/UQdeco3500/Monalisa/wiki/Design-Process)
 
-In the dynamic setting of the modern art gallery, the need for technologies that foster a seamless interactive experience is more prominent than ever. Our final prototype, the Monalisa device, in its elegance and simplicity, is engineered to reshape the way visitors engage with art, underpinned by an array of theoretical concepts.
+In the dynamic setting of the modern art gallery, the need for technologies that foster a seamless interactive experience is more prominent than ever. Our final prototype, the Monalisa device, in its elegance and simplicity, is engineered to reshape the way visitors engage with art.
 
 **Awareness & Location-awareness:** 
 As visitors traverse the spacious confines of the UQ Art Gallery, the Monalisa device demonstrates a keen sense of location-awareness. When the user approached a painting, the device was instantly triggered, showcasing its inherent capability to recognize the user's proximity to specific artworks. This fosters immediate, contextual interaction, enhancing the visitor's awareness of their surroundings and the art in front of them.

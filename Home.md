@@ -115,4 +115,57 @@ However, although the prototype functionalities are well-perceived by the partic
 # 5 Ethical Consideration
 [The link to the Ethical considerations](https://github.com/UQdeco3500/Monalisa/wiki/Ethical-Consideration)
 
+#6 User Evaluation of the final prototype
+
+### **Olivia's Testing**
+
+Olivia looked at the artwork, took a moment to reflect, and clicked on the "happy" emoji.
+**Observation:** Olivia seemed to intuitively understand the function of the emoji buttons and made her selection effortlessly.
+
+Olivia navigated easily to the 'collect' option and added the artwork to her collection.
+**Observation:** The collection mechanism seemed straightforward and caused no confusion.
+
+After contemplating another artwork, Olivia pressed the "sad" emoji.
+**Observation:** The change in emoji selection was smooth, indicating ease of access and user flexibility.
+
+Upon revisiting the collection, Olivia took note of the percentage shifts on the page, appreciating how they provided a clear representation of the collective sentiment towards the artworks.
+**Observation:** The device rapidly updates user interactions, keeping the content current and relevant.
+
+Olivia accessed the 3D map and, with slight hesitation, located a painting in the adjacent room.
+**Observation:** While she found the painting, the map might benefit from more distinct markers or clearer pathways.
+
+### **Gina's Testing**
+
+Gina quickly selected the "neutral" emoji after viewing the second artwork.
+**Observation:** The interface seemed intuitive enough for a quick interaction.
+
+Gina appeared slightly puzzled but soon located the 'collect!' option in the navigation bar.
+**Observation:** A more prominent or intuitive 'collect' button might improve user experience.
+
+Gina then switched her selection to the "angry" emoji viewing the same artwork.
+**Observation:** The flexibility to switch between emotions was clear and hassle-free.
+
+Gina noticed the change in the information pages and browsed through the updated feedback.She also noticed the difference is percentage shown on the collection page.She mentioned that it would be great to have a whole description linked the paintings on this page.
+**Observation:** The feedback's responsiveness added a dynamic layer to the device's functionality.
+
+Gina smoothly navigated through the 3D map, arriving at her desired artwork in no time.
+**Observation:** The 3D map proved to be an effective tool for Gina, showcasing its potential to guide users adeptly.
+
+### **Hung's Testing**
+
+Hung hesitated briefly before choosing the "sad" emoji.
+**Observation:** While he took a moment longer, Hung still managed to interact without any notable difficulties.
+
+Hung added the artwork to his collection without any hesitation.
+**Observation:** The collection feature's straightforwardness was evident in Hung's quick interaction.
+
+Hung shifted to the "happy" emoji of the same artwork.
+**Observation:** Switching between emotions was seamless and user-friendly.
+
+Hung reviewed the changes in his collection and seemed pleased with the dynamic feedback.He mentioned that the percentage makes him feel more pleased and connected, because of the high percentage in other users feeling the same about this artwork.
+**Observation:** The device's quick updating system added to its appeal, keeping the user experience fresh and engaging.
+
+Hung used the 3D map and located the artwork, although it took him a bit longer than expected.
+**Observation:** Some users, like Hung, might benefit from a brief tutorial or guide to fully utilize the 3D map feature.
+
 

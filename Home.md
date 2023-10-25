@@ -202,4 +202,13 @@ Hung used the 3D map and located the artwork, although it took him a bit longer 
 
 **Observation:** Some users, like Hung, might benefit from a brief tutorial or guide to fully utilize the 3D map feature.
 
+# 7 Promotional materials & Posters
+## Posters
+![DECO3500 Mona Lisa](https://github.com/UQdeco3500/Monalisa/assets/92884378/bc7ec255-1e10-4545-97fc-1c025ea39634)
+
+## Brochure
+![Mona Lisa Brochure](https://github.com/UQdeco3500/Monalisa/assets/92884378/304fd3c4-9c8d-4633-9a96-b9d4bcf72529)
+
+## Video
+https://drive.google.com/file/d/1J-QH6aU0dtzRHwMjgyxTcR595LB3l-GT/view?usp=share_link
 

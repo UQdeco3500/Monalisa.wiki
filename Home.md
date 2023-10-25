@@ -112,8 +112,6 @@ However, although the prototype functionalities are well-perceived by the partic
 # 4 Design Process
 [The link to the Design Process](https://github.com/UQdeco3500/Monalisa/wiki/Design-Process)
 
-**The Monalisa Device **
-
 In the dynamic setting of the modern art gallery, the need for technologies that foster a seamless interactive experience is more prominent than ever. The Monalisa device, in its elegance and simplicity, is engineered to reshape the way visitors engage with art, underpinned by an array of theoretical concepts.
 
 **Awareness & Location-awareness:** 

@@ -191,6 +191,8 @@ Overall, the Monalisa Device, based on the results, appears to be a promising pr
 
 Barrett, T. (2000). Studies invited lecture: About art interpretation for art education. Studies in art education, 42(1), 5-19. https://doi.org/10.1080/00393541.2000.11650471
 
+Pollalis, C., Gilvin, A., Westendorf, L., Futami, L., Virgilio, B., Hsiao, D., & Shaer, O. (2018). ARtLens. Proceedings of the 2018 ACM Conference Companion Publication on Designing Interactive Systems. https://doi.org/10.1145/3197391.3205435
+
 Mason, D. D. M., & McCarthy, C. (2006). “The feeling of exclusion”: Young peoples’ perceptions of art galleries. Museum Management and Curatorship, 21(1), 20–31. https://doi.org/10.1080/09647770600402101
 
 Salkind, L., & Salkind, N. J. (1997). Gender and Age Differences in Preference for Works of Art. Studies in Art Education, 38(4), 246–256. https://doi.org/10.1080/00393541.1997.11650013

@@ -166,11 +166,11 @@ Overall, the Monalisa Device, based on the results, appears to be a promising pr
 1. Observation: all team members
 2. Interviews: all team members
 3. Sketching: all team members
-4. User Testing: Chun-Ying, Siang-Yao, Xiyao, Helena
+4. User Testing: all team members
 5. Prototype
 * Figma: Xiyao, Helena, Chun-Ying, Siang-Yao
 * Unity: Lin Tseng
-* HTML, CSS, JavaScript: Lin Tseng
+* HTML, CSS, JavaScript, PHP: Lin Tseng
 * Gathering painting information: Helena
 6. Literature Research: Helena, Chun-Ying
 7. Week 6 Presentation

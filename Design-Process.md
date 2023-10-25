@@ -70,7 +70,7 @@ When we first developed a concept for our project, it was very much mobile but l
 * For the younger generation, exploring an art gallery goes beyond simply appreciating artistic creations (Suess, 2018).
 * Young people show desires for virtual gallery tours and in-gallery activities they can participate in (Mason & McCarthy, 2006).
 
-## 4-4 Development in final product
+## 4-4 Development in final product - Monalisa
 
 Based on the extensive feedback and insights gleaned from our prototype testing and evaluation, we are venturing into designing an interactive prototype using Unity. 
 
@@ -81,6 +81,39 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/6c62d8e9-dd5f-4fea-95cd-6
 2. **Enhanced Feedback Mechanisms**: Building on Unity's robust capabilities, our prototype will provide immediate feedback to users' interactions, furthering their sense of immersion and connection with the art (and other users will be done in future work).
 
 https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3081c72fc63e
+
+After receiving feedback from Professor Lorna, it became clear that a Unity website alone wouldn't suffice. She emphasized the need to redesign the entire interface, aiming for a website that truly replicates the user experience of this portable device. In addressing the question, "What makes this device revolutionary in reshaping the art gallery experience?", the answer becomes apparent.
+
+1. **Intuitive User Experience**
+From the moment it's handed over to visitors stepping into the art world for the first time, it's evident that Monalisa is not just another electronic gadget. Designed with simplicity in mind, the device springs to life when in proximity to an artwork. Rather than overwhelming users with complex operations, Monalisa simplifies the interaction to a fundamental human emotion. It asks, "How does this painting make you feel?" - encapsulating the core essence of art appreciation.
+
+<img height="370" alt="Picture 1" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/7a4a42a6-1bf6-4a61-96a4-44768602c594">
+
+2. **Personalized Art Insights**
+Monalisa’s brilliance lies not just in its ability to register feelings, but also in its capability to respond to them. After the user selects an emotion, be it happiness, sadness, anger, or neutrality, the device tailors its feedback accordingly. This means the information Stephanie receives is not just generic. It’s attuned to her emotional response, allowing a richer and deeper connection with the artwork.
+
+<img height="370" alt="Picture 2" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/753cac48-ad2e-4499-aa4e-ae64bdcafbc3">
+<img height="370" alt="Picture 3" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/0cd6244f-7686-467c-80ce-eb7c1626a037">
+
+
+3. **A Collective Artistic Pulse**
+Yet, the Monalisa's prowess doesn't stop at personal interactions. As demonstrates in the following image, the device is constantly assimilating the collective emotions of all its users, offering an aggregated emotional perspective on the collection page. Visitors can now gauge the general sentiment towards an artwork, adding a layer of community-driven insights to their experience.
+
+<img height="370" alt="Screenshot 2023-10-25 at 6 21 12 pm" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/38929839-d6f1-4820-b015-45e33057f52d">
+
+<img height="370" alt="Picture 4" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1089430f-4154-4fbf-9e70-7fa3757c23b9">
+
+
+4. **Immersive Navigation Capabilities**
+For those who've ever felt disoriented in a vast gallery, the Monalisa is a game-changer. Its integrated 3D map, with a video manual and vivid detailing, ensures that every artwork, no matter how remotely placed, is accessible. The user can seamless navigation from one high-rated artwork to another is testimony to this impeccable feature.
+
+<img height="370" alt="Screenshot 2023-10-25 at 6 29 59 pm" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1a7dc013-eea2-46d6-b650-e06a01b5159a">
+
+<img height="370" alt="Picture 5" src="https://github.com/UQdeco3500/Monalisa/assets/92884378/1918621f-0e03-4ae1-a0c9-e70fbc2277f2">
+
+Monalisa, evolves from being a mere electronic companion to an integral part of the art appreciation process. It bridges the gap between novice explorers and seasoned aficionados, making the world of art relatable, engaging, and deeply personal.
+
+In essence, Monalisa doesn't merely present art; it immerses you in it. It's not about observing from a distance, but feeling, connecting, and engaging with every brushstroke. In the words of the creators, with Monalisa, you don't just see art – you feel it.
 
 ## 4-5 Limitations
 
@@ -104,7 +137,7 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 * Speaker: Lin Tseng
 8. Final Tradeshow 
 * Poster Design: Siang-Yao, Chun-Ying
-* Poster Content: Chun-Ying, Helena
+* Poster Content: Chun-Ying, Helena, Lin Tseng
 * Flyer: Siang-Yao, Chun-Ying, Helena
 * Promotional Video: Lin Tseng, Xiyao
 * Speaker: Lin Tseng

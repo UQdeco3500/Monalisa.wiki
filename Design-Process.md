@@ -99,15 +99,16 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 * HTML, CSS, JavaScript: Lin Tseng
 * Gathering painting information: Helena
 6. Literature Research: Helena, Chun-Ying
-7. Poster
-* Design: Siang-Yao, Chun-Ying
-* Content: Chun-Ying, Helena
-8. Flyer: Siang-Yao, Chun-Ying, Helena
-9. Promotional Video: Xiyao
-10. Week 6 Presentation
+7. Week 6 Presentation
 * Slides: all team members
 * Speaker: Lin Tseng
-11. Github Maintenance: all team members
+8. Final Tradeshow 
+* Poster Design: Siang-Yao, Chun-Ying
+* Poster Content: Chun-Ying, Helena
+* Flyer: Siang-Yao, Chun-Ying, Helena
+* Promotional Video: Lin Tseng, Xiyao
+* Speaker: Lin Tseng
+9. Github Maintenance: all team members
 
 ## 4-7 References
 

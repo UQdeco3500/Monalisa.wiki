@@ -160,6 +160,8 @@ Overall, the Monalisa Device, based on the results, appears to be a promising pr
 
 1. The study was limited to art galleries in the Brisbane area, especially QAGOMA and UQ Art Gallery. Therefore, further research may need to be done to reaffirm the effectiveness design implementation we came up with if it was to be applied in a wider scale.
 2. Our study did not cover digital art installments or collections.
+3. Due to time constraints, we did not have the opportunity to implement a wider array of emojis to our pop-up question. This would potentially refine the process of chunking the background stories to be more specific to each piece of artwork.
+4. It is worth studying how the incorporation of audio and music would improve our design.
 
 ## 4-6 Team Task Allocation
 

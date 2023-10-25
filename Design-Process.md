@@ -163,26 +163,23 @@ Overall, the Monalisa Device, based on the results, appears to be a promising pr
 
 ## 4-6 Team Task Allocation
 
-1. Observation: all team members
-2. Interviews: all team members
-3. Sketching: all team members
-4. User Testing: all team members
-5. Prototype
+1. Observation, Interviews, Sketching, User Testing: all team members
+2. Prototype
 * Figma: Xiyao, Helena, Chun-Ying, Siang-Yao
 * Unity: Lin Tseng
 * HTML, CSS, JavaScript, PHP: Lin Tseng
 * Gathering painting information: Helena
-6. Literature Research: Helena, Chun-Ying
-7. Week 6 Presentation
+3. Literature Research: Helena, Chun-Ying
+3. Week 6 Presentation
 * Slides: all team members
 * Speaker: Lin Tseng
-8. Final Tradeshow 
+4. Final Tradeshow 
 * Poster Design: Siang-Yao, Chun-Ying
 * Poster Content: Chun-Ying, Helena, Lin Tseng
 * Flyer: Siang-Yao, Chun-Ying, Helena
 * Promotional Video: Lin Tseng, Xiyao
 * Speaker: Lin Tseng
-9. Github Maintenance: all team members
+5. Github Maintenance: all team members
 
 ## 4-7 References
 

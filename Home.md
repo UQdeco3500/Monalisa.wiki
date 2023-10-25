@@ -172,7 +172,11 @@ Gina then switched her selection to the "angry" emoji viewing the same artwork.
 
 The flexibility to switch between emotions was clear and hassle-free.
 
-Gina noticed the change in the information pages and browsed through the updated feedback.She also noticed the difference is percentage shown on the collection page.She mentioned that it would be great to have a whole description linked the paintings on this page.
+Gina noticed the change in the information pages and browsed through the updated feedback.
+
+She also noticed the difference is percentage shown on the collection page.
+
+She mentioned that it would be great to have a whole description linked the paintings on this page.
 
 The feedback's responsiveness added a dynamic layer to the device's functionality.
 

@@ -20,7 +20,7 @@ We identified several key aspects as follows:
 * Based on the feedback received, we made several iterations, including adding the capability to adjust lighting levels on the interface and providing instructions for new users.
 6. Iterated the prototypes based on the user testing and conducting [Final development](https://github.com/UQdeco3500/Monalisa/wiki#4-4-development-in-final-product)
 
-Detailed information for each stage is accessible through the records of the stand-up meetings.
+Detailed information for each stage is accessible through the records of the stand-up meetings in [Homepage](https://github.com/UQdeco3500/Monalisa/wiki).
 
 ## 4-2 Overall Project Summary
 

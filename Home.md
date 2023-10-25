@@ -225,11 +225,12 @@ https://github.com/UQdeco3500/Monalisa/assets/92884378/3623bf3d-4b17-422e-8291-3
 7. Poster
 * Design: Siang-Yao, Chun-Ying
 * Content: Chun-Ying, Helena
-8. Promotional Video: Xiyao
-9. Week 6 Presentation
+8. Flyer: Siang-Yao, Chun-Ying, Helena
+9. Promotional Video: Xiyao
+10. Week 6 Presentation
 * Slides: all team members
 * Speaker: Lin Tseng
-10. Github Maintenance: all team members
+11. Github Maintenance: all team members
 
 ## 4-7 References
 

@@ -1,3 +1,5 @@
+Link to Design Process: https://github.com/UQdeco3500/Monalisa/wiki/Design-Process
+
 ## 4-1 Main Design Process
 Our design process extended through the entire semester, including:
 1. Literature Review
